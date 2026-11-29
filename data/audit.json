@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:38:19.493Z",
-  "snapshot": "2026-11-28T20:38:19.264Z",
+  "generated_at": "2026-11-29T21:00:05.604Z",
+  "snapshot": "2026-11-29T21:00:05.329Z",
   "scanned": 492,
   "variants": 1589,
   "findings": [
@@ -96,21 +96,21 @@
           ]
         },
         {
+          "label": "Hydra Four Post Power Rack - Prebuilt",
+          "detail": "$1110.89 (was $1317.89), /hydra-four-post-power-rack-prebuilt   vs   $1129.99 (was $1339.99), /hydra-four-post-power-rack-prebuilt-hgb",
+          "delta": "$19.10 apart, $22.10 before discounts",
+          "links": [
+            "https://bellsofsteel.com/products/hydra-four-post-power-rack-prebuilt",
+            "https://bellsofsteel.com/products/hydra-four-post-power-rack-prebuilt-hgb"
+          ]
+        },
+        {
           "label": "Roc Foldable 2 Post Cage - Prebuilt",
           "detail": "$611.45 (was $719.95), /roc-foldable-two-post-cage-prebuilt   vs   $594.99 (was $699.99), /roc-foldable-two-post-cage-prebuilt-hgb",
           "delta": "$16.46 apart, $19.96 before discounts",
           "links": [
             "https://bellsofsteel.com/products/roc-foldable-two-post-cage-prebuilt",
             "https://bellsofsteel.com/products/roc-foldable-two-post-cage-prebuilt-hgb"
-          ]
-        },
-        {
-          "label": "Hydra Four Post Power Rack - Prebuilt",
-          "detail": "$1113.89 (was $1317.89), /hydra-four-post-power-rack-prebuilt   vs   $1129.99 (was $1339.99), /hydra-four-post-power-rack-prebuilt-hgb",
-          "delta": "$16.10 apart, $22.10 before discounts",
-          "links": [
-            "https://bellsofsteel.com/products/hydra-four-post-power-rack-prebuilt",
-            "https://bellsofsteel.com/products/hydra-four-post-power-rack-prebuilt-hgb"
           ]
         },
         {
@@ -129,9 +129,9 @@
       "id": "zero-price",
       "severity": "high",
       "title": "Products priced at $0.00 or $0.01 are exposed in the public feed",
-      "count": 8,
+      "count": 7,
       "unit": "products",
-      "summary": "32 purchasable variants across 8 products carry a price of $1.00 or less. 3 of them are recognisably deliberate, \"FREE FOR BUILDERS\" hardware and placeholder variants named \"Variant for price 0\" that belong to a bundling app.",
+      "summary": "31 purchasable variants across 7 products carry a price of $1.00 or less. 2 of them are recognisably deliberate, \"FREE FOR BUILDERS\" hardware and placeholder variants named \"Variant for price 0\" that belong to a bundling app.",
       "impact": "Nothing in the feed distinguishes these from real products, so anything reading products.json inherits them: shopping feeds, analytics, price monitoring, any internal tool. Spotter recommended one as the cheapest fix for an equipment gap until I filtered them out.",
       "fix": "Move builder scaffolding to a dedicated product type or unpublish it from the online-store channel so it stops appearing in the feed at all.",
       "evidence": [
@@ -376,9 +376,9 @@
       "id": "parts-coverage",
       "severity": "high",
       "title": "Expensive machines have no spare parts published",
-      "count": 10,
+      "count": 11,
       "unit": "machines over $500",
-      "summary": "Bells of Steel publishes 68 spare parts covering 29 products. 10 serviceable machines priced over $500 are not among them, the most expensive being the Blitz Magnetic Resistance Manual Treadmill at $4750.",
+      "summary": "Bells of Steel publishes 68 spare parts covering 29 products. 11 serviceable machines priced over $500 are not among them, the most expensive being the Blitz Magnetic Resistance Manual Treadmill at $4750.",
       "impact": "A treadmill that fails in year two has nothing to sell the customer and nothing for support to point at, a warranty conversation with no good ending, on your highest-ticket items. Spare parts are also a margin-rich line being left on the table.",
       "fix": "Work down this list by price. Every machine over $1,000 should have at least its wear parts - pads, cables, bushings - published before the next warranty season.",
       "evidence": [
@@ -407,19 +407,27 @@
           ]
         },
         {
-          "label": "The Dreadmill",
-          "detail": "Cardio Machine",
-          "delta": "$1575",
-          "links": [
-            "https://bellsofsteel.com/products/the-dreadmill"
-          ]
-        },
-        {
           "label": "Reverse Hammer 2 In 1 GHD And Reverse Back Extension",
           "detail": "Strength Machine",
           "delta": "$1350",
           "links": [
             "https://bellsofsteel.com/products/reverse-hammer"
+          ]
+        },
+        {
+          "label": "Leg Press Hack Squat Machine",
+          "detail": "Strength Machine",
+          "delta": "$1330",
+          "links": [
+            "https://bellsofsteel.com/products/leg-press-hack-squat-set"
+          ]
+        },
+        {
+          "label": "The Dreadmill",
+          "detail": "Cardio Machine",
+          "delta": "$1300",
+          "links": [
+            "https://bellsofsteel.com/products/the-dreadmill"
           ]
         },
         {
@@ -452,14 +460,6 @@
           "delta": "$900",
           "links": [
             "https://bellsofsteel.com/products/belt-squat-machine"
-          ]
-        },
-        {
-          "label": "Lat Pulldown Low Row Machine",
-          "detail": "Cable Machine",
-          "delta": "$750",
-          "links": [
-            "https://bellsofsteel.com/products/lat-pulldown-low-row-machine"
           ]
         }
       ]
@@ -512,9 +512,9 @@
       "id": "oos-published",
       "severity": "medium",
       "title": "Products are published with every variant out of stock",
-      "count": 93,
+      "count": 106,
       "unit": "products",
-      "summary": "93 products have no purchasable variant but remain live in the storefront feed.",
+      "summary": "106 products have no purchasable variant but remain live in the storefront feed.",
       "impact": "These pages still absorb ad clicks, still rank, and still take up crawl budget, and every visit that reaches one converts at zero. They are also the pages most likely to generate a \"when is this back?\" ticket.",
       "fix": "Auto-route sustained zero-inventory products to a back-in-stock capture page rather than leaving a dead add-to-cart button.",
       "evidence": [

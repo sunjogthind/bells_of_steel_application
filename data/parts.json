@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:38:19.422Z",
+  "generated_at": "2026-11-29T21:00:05.518Z",
   "productCount": 29,
   "partCount": 68,
   "parts": [
@@ -826,16 +826,22 @@
       "url": "https://bellsofsteel.com/products/residential-manual-treadmill"
     },
     {
-      "title": "The Dreadmill",
-      "type": "Cardio Machine",
-      "priceCents": 157499,
-      "url": "https://bellsofsteel.com/products/the-dreadmill"
-    },
-    {
       "title": "Reverse Hammer 2 In 1 GHD And Reverse Back Extension",
       "type": "Strength Machine",
       "priceCents": 134999,
       "url": "https://bellsofsteel.com/products/reverse-hammer"
+    },
+    {
+      "title": "Leg Press Hack Squat Machine",
+      "type": "Strength Machine",
+      "priceCents": 132999,
+      "url": "https://bellsofsteel.com/products/leg-press-hack-squat-set"
+    },
+    {
+      "title": "The Dreadmill",
+      "type": "Cardio Machine",
+      "priceCents": 129999,
+      "url": "https://bellsofsteel.com/products/the-dreadmill"
     },
     {
       "title": "Blitz Stepper",
