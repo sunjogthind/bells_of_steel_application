@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T03:17:52.501Z",
-  "snapshot": "2026-12-01T03:17:52.299Z",
+  "generated_at": "2026-12-02T11:23:50.379Z",
+  "snapshot": "2026-12-02T11:23:50.191Z",
   "scanned": 491,
   "variants": 1588,
   "findings": [
@@ -129,9 +129,9 @@
       "id": "zero-price",
       "severity": "high",
       "title": "Products priced at $0.00 or $0.01 are exposed in the public feed",
-      "count": 7,
+      "count": 8,
       "unit": "products",
-      "summary": "31 purchasable variants across 7 products carry a price of $1.00 or less. 2 of them are recognisably deliberate, \"FREE FOR BUILDERS\" hardware and placeholder variants named \"Variant for price 0\" that belong to a bundling app.",
+      "summary": "32 purchasable variants across 8 products carry a price of $1.00 or less. 3 of them are recognisably deliberate, \"FREE FOR BUILDERS\" hardware and placeholder variants named \"Variant for price 0\" that belong to a bundling app.",
       "impact": "Nothing in the feed distinguishes these from real products, so anything reading products.json inherits them: shopping feeds, analytics, price monitoring, any internal tool. Spotter recommended one as the cheapest fix for an equipment gap until I filtered them out.",
       "fix": "Move builder scaffolding to a dedicated product type or unpublish it from the online-store channel so it stops appearing in the feed at all.",
       "evidence": [
@@ -512,9 +512,9 @@
       "id": "oos-published",
       "severity": "medium",
       "title": "Products are published with every variant out of stock",
-      "count": 103,
+      "count": 83,
       "unit": "products",
-      "summary": "103 products have no purchasable variant but remain live in the storefront feed.",
+      "summary": "83 products have no purchasable variant but remain live in the storefront feed.",
       "impact": "These pages still absorb ad clicks, still rank, and still take up crawl budget, and every visit that reaches one converts at zero. They are also the pages most likely to generate a \"when is this back?\" ticket.",
       "fix": "Auto-route sustained zero-inventory products to a back-in-stock capture page rather than leaving a dead add-to-cart button.",
       "evidence": [
@@ -567,35 +567,35 @@
           ]
         },
         {
-          "label": "Roc Foldable 4 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "label": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
           "detail": "1 variant, none available",
           "delta": "unbuyable",
           "links": [
-            "https://bellsofsteel.com/products/roc-foldable-four-post-cage-prebuilt"
+            "https://bellsofsteel.com/products/hydra-3-x-3-inch-flat-foot-power-rack-prebuilt"
           ]
         },
         {
-          "label": "Roc Foldable 2 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "label": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
           "detail": "1 variant, none available",
           "delta": "unbuyable",
           "links": [
-            "https://bellsofsteel.com/products/roc-foldable-two-post-cage-prebuilt"
+            "https://bellsofsteel.com/products/hydra-squat-stand-prebuilt"
           ]
         },
         {
-          "label": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "label": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
           "detail": "1 variant, none available",
           "delta": "unbuyable",
           "links": [
-            "https://bellsofsteel.com/products/manticore-collegiate-power-rack-prebuilt"
+            "https://bellsofsteel.com/products/hydra-half-rack-prebuilt"
           ]
         },
         {
-          "label": "Manticore Folding Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "label": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
           "detail": "1 variant, none available",
           "delta": "unbuyable",
           "links": [
-            "https://bellsofsteel.com/products/manctiore-folding-power-rack-prebuilt"
+            "https://bellsofsteel.com/products/hydra-collegiate-power-rack-prebuilt"
           ]
         }
       ]
