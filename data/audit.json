@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T11:23:50.379Z",
-  "snapshot": "2026-12-02T11:23:50.191Z",
+  "generated_at": "2026-12-03T15:21:18.716Z",
+  "snapshot": "2026-12-03T15:21:18.519Z",
   "scanned": 491,
-  "variants": 1588,
+  "variants": 1585,
   "findings": [
     {
       "id": "duplicate-pricing",
@@ -326,7 +326,7 @@
       "title": "The compatibility tags contradict the product titles",
       "count": 5,
       "unit": "products",
-      "summary": "151 products carry the hgb_ tags that drive Home Gym Builder compatibility. 1 says in its own title that it fits both rack families while carrying tags for only one; 4 more name both families and carry no tags at all.",
+      "summary": "150 products carry the hgb_ tags that drive Home Gym Builder compatibility. 1 says in its own title that it fits both rack families while carrying tags for only one; 4 more name both families and carry no tags at all.",
       "impact": "These attachments are invisible to your builder for the family they were left out of. A customer configuring that rack is never offered a part that physically fits it, and the title they can read says otherwise.",
       "fix": "Reconcile the hgb_ tags against product titles as a scheduled check. The comparison is cheap and it is exactly the sort of drift nobody notices by hand.",
       "evidence": [
@@ -376,9 +376,9 @@
       "id": "parts-coverage",
       "severity": "high",
       "title": "Expensive machines have no spare parts published",
-      "count": 10,
+      "count": 12,
       "unit": "machines over $500",
-      "summary": "Bells of Steel publishes 68 spare parts covering 29 products. 10 serviceable machines priced over $500 are not among them, the most expensive being the Blitz Magnetic Resistance Manual Treadmill at $4750.",
+      "summary": "Bells of Steel publishes 68 spare parts covering 29 products. 12 serviceable machines priced over $500 are not among them, the most expensive being the Blitz Magnetic Resistance Manual Treadmill at $4750.",
       "impact": "A treadmill that fails in year two has nothing to sell the customer and nothing for support to point at, a warranty conversation with no good ending, on your highest-ticket items. Spare parts are also a margin-rich line being left on the table.",
       "fix": "Work down this list by price. Every machine over $1,000 should have at least its wear parts - pads, cables, bushings - published before the next warranty season.",
       "evidence": [
@@ -447,19 +447,19 @@
           ]
         },
         {
+          "label": "Hydra Four Post Converter Bench",
+          "detail": "Bench",
+          "delta": "$900",
+          "links": [
+            "https://bellsofsteel.com/products/hydra-four-post-converter-bench"
+          ]
+        },
+        {
           "label": "Belt Squat Machine",
           "detail": "Strength Machine",
           "delta": "$900",
           "links": [
             "https://bellsofsteel.com/products/belt-squat-machine"
-          ]
-        },
-        {
-          "label": "Lat Pulldown Low Row Machine",
-          "detail": "Cable Machine",
-          "delta": "$750",
-          "links": [
-            "https://bellsofsteel.com/products/lat-pulldown-low-row-machine"
           ]
         }
       ]
@@ -512,9 +512,9 @@
       "id": "oos-published",
       "severity": "medium",
       "title": "Products are published with every variant out of stock",
-      "count": 83,
+      "count": 76,
       "unit": "products",
-      "summary": "83 products have no purchasable variant but remain live in the storefront feed.",
+      "summary": "76 products have no purchasable variant but remain live in the storefront feed.",
       "impact": "These pages still absorb ad clicks, still rank, and still take up crawl budget, and every visit that reaches one converts at zero. They are also the pages most likely to generate a \"when is this back?\" ticket.",
       "fix": "Auto-route sustained zero-inventory products to a back-in-stock capture page rather than leaving a dead add-to-cart button.",
       "evidence": [
@@ -532,30 +532,6 @@
           "delta": "unbuyable",
           "links": [
             "https://bellsofsteel.com/products/lat-pulldown-bars"
-          ]
-        },
-        {
-          "label": "Human Trainer Bodyweight Suspension System",
-          "detail": "2 variants, none available",
-          "delta": "unbuyable",
-          "links": [
-            "https://bellsofsteel.com/products/human-trainer-bodyweight-suspension-system"
-          ]
-        },
-        {
-          "label": "Ultimate Backyard Training Bundle",
-          "detail": "210 variants, none available",
-          "delta": "unbuyable",
-          "links": [
-            "https://bellsofsteel.com/products/ultimate-backyard-gym-bundle"
-          ]
-        },
-        {
-          "label": "Cable Accessory Bundle",
-          "detail": "2 variants, none available",
-          "delta": "unbuyable",
-          "links": [
-            "https://bellsofsteel.com/products/cable-accessory-bundle"
           ]
         },
         {
@@ -591,11 +567,35 @@
           ]
         },
         {
-          "label": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "label": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
           "detail": "1 variant, none available",
           "delta": "unbuyable",
           "links": [
-            "https://bellsofsteel.com/products/hydra-collegiate-power-rack-prebuilt"
+            "https://bellsofsteel.com/products/manticore-half-rack-prebuilt"
+          ]
+        },
+        {
+          "label": "Fat Bar - Lat Pulldown Bar",
+          "detail": "1 variant, none available",
+          "delta": "unbuyable",
+          "links": [
+            "https://bellsofsteel.com/products/fat-bar-lat-pulldown-bar"
+          ]
+        },
+        {
+          "label": "All-in-One Trainer - OLD Version on Clearance",
+          "detail": "1 variant, none available",
+          "delta": "unbuyable",
+          "links": [
+            "https://bellsofsteel.com/products/all-in-one-trainer-old"
+          ]
+        },
+        {
+          "label": "Multi-Purpose Olympic Barbell – The Utility Bar",
+          "detail": "1 variant, none available",
+          "delta": "unbuyable",
+          "links": [
+            "https://bellsofsteel.com/products/multi-purpose-barbell-utility-bar"
           ]
         }
       ]
@@ -848,11 +848,11 @@
   "clean": [
     {
       "label": "No SKU collisions",
-      "detail": "1350 SKUs checked, 1 reused across different products."
+      "detail": "1347 SKUs checked, 1 reused across different products."
     },
     {
       "label": "Discontinued products are genuinely unbuyable",
-      "detail": "23 tagged Discontinued, 0 still purchasable."
+      "detail": "24 tagged Discontinued, 0 still purchasable."
     },
     {
       "label": "Vendor is consistent everywhere else",

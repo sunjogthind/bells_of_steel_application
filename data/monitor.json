@@ -1,6 +1,261 @@
 {
-  "generated_at": "2026-12-02T11:23:50.459Z",
+  "generated_at": "2026-12-03T15:21:18.791Z",
   "runs": [
+    {
+      "at": "2026-12-03T15:21:18.519Z",
+      "date": "2026-12-03",
+      "baseline": false,
+      "comparedTo": "2026-12-02T11:23:50.191Z",
+      "productCount": 491,
+      "changeCount": 32,
+      "bySeverity": {
+        "alert": 5,
+        "notable": 0,
+        "good": 12,
+        "info": 15
+      },
+      "changes": [
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Human Trainer Bodyweight Suspension System",
+          "handle": "human-trainer-bodyweight-suspension-system",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Human Trainer Bodyweight Suspension System",
+          "handle": "human-trainer-bodyweight-suspension-system",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Ultimate Backyard Training Bundle",
+          "handle": "ultimate-backyard-gym-bundle",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Ultimate Backyard Training Bundle",
+          "handle": "ultimate-backyard-gym-bundle",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Cable Accessory Bundle",
+          "handle": "cable-accessory-bundle",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Cable Accessory Bundle",
+          "handle": "cable-accessory-bundle",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "All-in-One Trainer - OLD Version on Clearance",
+          "handle": "all-in-one-trainer-old",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "All-in-One Trainer - OLD Version on Clearance",
+          "handle": "all-in-one-trainer-old",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Four Post Converter Bench",
+          "handle": "hydra-four-post-converter-bench",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Four Post Converter Bench",
+          "handle": "hydra-four-post-converter-bench",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Two Post Converter Bench",
+          "handle": "hydra-two-post-converter-bench",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Two Post Converter Bench",
+          "handle": "hydra-two-post-converter-bench",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "KG Competition Bumper Plate Sets",
+          "handle": "kg-competition-bumper-plate-sets",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "KG Competition Bumper Plate Sets",
+          "handle": "kg-competition-bumper-plate-sets",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Weightlifting Platform",
+          "handle": "weightlifting-platform",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Weightlifting Platform",
+          "handle": "weightlifting-platform",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Deadlift Platform Single Layer Centre Connection + hardware",
+          "handle": "deadlift-platform-single-layer-centre-connection-hardware",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Deadlift Platform Single Layer Centre Connection + hardware",
+          "handle": "deadlift-platform-single-layer-centre-connection-hardware",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt-hgb",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt-hgb",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Foam Roller",
+          "handle": "foam-roller",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Foam Roller",
+          "handle": "foam-roller",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Lat Pulldown Bar",
+          "handle": "lat-pulldown-bar",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Lat Pulldown Bar",
+          "handle": "lat-pulldown-bar",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "parts-coverage",
+          "handle": null,
+          "detail": "Audit rule \"parts-coverage\" moved 10 → 12."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 83 → 76."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 8,
+        "zero-weight": 41,
+        "vendor-corrupt": 0,
+        "compat-graph": 5,
+        "parts-coverage": 12,
+        "fake-sale": 4,
+        "oos-published": 76,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 28,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-02T11:23:50.191Z",
       "date": "2026-12-02",
@@ -6293,149 +6548,6 @@
         "specs-hidden": 92,
         "missing-sku": 10,
         "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-02T21:58:21.055Z",
-      "date": "2026-11-02",
-      "baseline": false,
-      "comparedTo": "2026-11-01T18:09:52.780Z",
-      "productCount": 493,
-      "changeCount": 16,
-      "bySeverity": {
-        "alert": 1,
-        "notable": 0,
-        "good": 8,
-        "info": 7
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Folding Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manctiore-folding-power-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Folding Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manctiore-folding-power-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Folding Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-folding-half-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Folding Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-folding-half-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Four Post Converter Bench",
-          "handle": "hydra-four-post-converter-bench",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Four Post Converter Bench",
-          "handle": "hydra-four-post-converter-bench",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Dip Belt",
-          "handle": "dip-belt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Dip Belt",
-          "handle": "dip-belt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Folding Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manctiore-folding-power-rack-prebuilt-hgb",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Folding Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manctiore-folding-power-rack-prebuilt-hgb",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Folding Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-folding-half-rack-prebuilt-hgb",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Folding Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-folding-half-rack-prebuilt-hgb",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Aluminum Technique Barbell",
-          "handle": "technique-ball",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Aluminum Technique Barbell",
-          "handle": "technique-ball",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 15 → 14."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 70 → 65."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 17,
-        "zero-weight": 46,
-        "vendor-corrupt": 9,
-        "compat-graph": 5,
-        "parts-coverage": 14,
-        "fake-sale": 17,
-        "oos-published": 65,
-        "taxonomy": 118,
-        "specs-hidden": 92,
-        "missing-sku": 11,
-        "thin-description": 36,
         "no-images": 2
       }
     }
