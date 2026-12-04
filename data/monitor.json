@@ -1,6 +1,93 @@
 {
-  "generated_at": "2026-12-03T15:21:18.791Z",
+  "generated_at": "2026-12-04T21:14:59.460Z",
   "runs": [
+    {
+      "at": "2026-12-04T21:14:59.144Z",
+      "date": "2026-12-04",
+      "baseline": false,
+      "comparedTo": "2026-12-03T15:21:18.519Z",
+      "productCount": 491,
+      "changeCount": 8,
+      "bySeverity": {
+        "alert": 4,
+        "notable": 1,
+        "good": 0,
+        "info": 3
+      },
+      "changes": [
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "NÜOBELL-S Floor Stand",
+          "handle": "nuobell-s-floor-stand",
+          "detail": "$69.99 → $269.99 (+$200.00)"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Weightlifting Platform",
+          "handle": "weightlifting-platform",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Weightlifting Platform",
+          "handle": "weightlifting-platform",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Double Hook Straight Bar Cable Attachment",
+          "handle": "double-hook-straight-bar",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Double Hook Straight Bar Cable Attachment",
+          "handle": "double-hook-straight-bar",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "NÜOBELL Floor Stand",
+          "handle": "nuobell-floor-stand",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "NÜOBELL Floor Stand",
+          "handle": "nuobell-floor-stand",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 76 → 79."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 8,
+        "zero-weight": 41,
+        "vendor-corrupt": 0,
+        "compat-graph": 5,
+        "parts-coverage": 12,
+        "fake-sale": 4,
+        "oos-published": 79,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 28,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-03T15:21:18.519Z",
       "date": "2026-12-03",
@@ -6401,149 +6488,6 @@
         "parts-coverage": 12,
         "fake-sale": 3,
         "oos-published": 65,
-        "taxonomy": 118,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-03T19:52:11.508Z",
-      "date": "2026-11-03",
-      "baseline": false,
-      "comparedTo": "2026-11-02T21:58:21.055Z",
-      "productCount": 492,
-      "changeCount": 16,
-      "bySeverity": {
-        "alert": 2,
-        "notable": 1,
-        "good": 9,
-        "info": 4
-      },
-      "changes": [
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Hydra Storage Builder",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "hydra-storage-builder-1"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Selfie Sentinel - Magnetic Rack Phone Holder",
-          "handle": "selfie-sentinel",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Selfie Sentinel - Magnetic Rack Phone Holder",
-          "handle": "selfie-sentinel",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Fat Bar - Olympic Curl Bar Cable Attachment",
-          "handle": "fat-bar-olympic-curl-bar-cable-attachment",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Fat Bar - Olympic Curl Bar Cable Attachment",
-          "handle": "fat-bar-olympic-curl-bar-cable-attachment",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Functional Trainer",
-          "handle": "functional-trainer",
-          "detail": "$769.97 → $1099.99 (+$330.02)"
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "zero-price",
-          "handle": null,
-          "detail": "Audit rule \"zero-price\" moved 17 → 16."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "zero-weight",
-          "handle": null,
-          "detail": "Audit rule \"zero-weight\" moved 46 → 45."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "vendor-corrupt",
-          "handle": null,
-          "detail": "Audit rule \"vendor-corrupt\" moved 9 → 8."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 14 → 15."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "fake-sale",
-          "handle": null,
-          "detail": "Audit rule \"fake-sale\" moved 17 → 18."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 65 → 62."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "missing-sku",
-          "handle": null,
-          "detail": "Audit rule \"missing-sku\" moved 11 → 10."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "thin-description",
-          "handle": null,
-          "detail": "Audit rule \"thin-description\" moved 36 → 35."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 16,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 15,
-        "fake-sale": 18,
-        "oos-published": 62,
         "taxonomy": 118,
         "specs-hidden": 92,
         "missing-sku": 10,
