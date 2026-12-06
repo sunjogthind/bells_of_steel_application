@@ -1,6 +1,142 @@
 {
-  "generated_at": "2026-12-05T20:58:23.156Z",
+  "generated_at": "2026-12-06T20:59:05.749Z",
   "runs": [
+    {
+      "at": "2026-12-06T20:59:05.074Z",
+      "date": "2026-12-06",
+      "baseline": false,
+      "comparedTo": "2026-12-05T20:58:22.869Z",
+      "productCount": 491,
+      "changeCount": 15,
+      "bySeverity": {
+        "alert": 6,
+        "notable": 0,
+        "good": 2,
+        "info": 7
+      },
+      "changes": [
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Half Rack Conversion Kits",
+          "handle": "half-rack-conversion-kits",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Half Rack Conversion Kits",
+          "handle": "half-rack-conversion-kits",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "All-Black Bumper Plate Sets",
+          "handle": "all-black-bumper-plate-sets",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "All-Black Bumper Plate Sets",
+          "handle": "all-black-bumper-plate-sets",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "1 Layer Band Peg - Deadlift Platform",
+          "handle": "1-layer-band-peg-deadlift-platform",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "1 Layer Band Peg - Deadlift Platform",
+          "handle": "1-layer-band-peg-deadlift-platform",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Deadlift Platform 95 (38) cm tube (4 pieces)",
+          "handle": "deadlift-platform-95-38-cm-tube-4-pieces",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Deadlift Platform 95 (38) cm tube (4 pieces)",
+          "handle": "deadlift-platform-95-38-cm-tube-4-pieces",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Deadlift Platform Bamboo Insert (Left)",
+          "handle": "deadlift-platform-bamboo-insert-left",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Deadlift Platform Bamboo Insert (Left)",
+          "handle": "deadlift-platform-bamboo-insert-left",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Aluminum Technique Barbell",
+          "handle": "technique-ball",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Aluminum Technique Barbell",
+          "handle": "technique-ball",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Foam Roller",
+          "handle": "foam-roller",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Foam Roller",
+          "handle": "foam-roller",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 81 → 84."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 8,
+        "zero-weight": 41,
+        "vendor-corrupt": 0,
+        "compat-graph": 5,
+        "parts-coverage": 12,
+        "fake-sale": 4,
+        "oos-published": 84,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 28,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-05T20:58:22.869Z",
       "date": "2026-12-05",
@@ -6002,191 +6138,6 @@
         "parts-coverage": 13,
         "fake-sale": 3,
         "oos-published": 72,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-05T20:21:36.080Z",
-      "date": "2026-11-05",
-      "baseline": false,
-      "comparedTo": "2026-11-04T20:06:28.983Z",
-      "productCount": 493,
-      "changeCount": 22,
-      "bySeverity": {
-        "alert": 9,
-        "notable": 1,
-        "good": 2,
-        "info": 10
-      },
-      "changes": [
-        {
-          "kind": "added",
-          "severity": "info",
-          "title": "T-Bar Row Platform & Bench Spotter Platform",
-          "detail": "New product in the feed at $431.99.",
-          "handle": "bench-spotter-deck-t-bar-row-platform"
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Basilisk Stack Loaded Leg Extension / Leg Curl",
-          "handle": "basilisk-stack-loaded-leg-extension-leg-curl",
-          "detail": "$424.99 → $164.99 ($260.00 cheaper)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Fat Bar - Lat Pulldown Bar",
-          "handle": "fat-bar-lat-pulldown-bar",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Fat Bar - Lat Pulldown Bar",
-          "handle": "fat-bar-lat-pulldown-bar",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Four Post Converter Bench",
-          "handle": "hydra-four-post-converter-bench",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Four Post Converter Bench",
-          "handle": "hydra-four-post-converter-bench",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Two Post Converter Bench",
-          "handle": "hydra-two-post-converter-bench",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Two Post Converter Bench",
-          "handle": "hydra-two-post-converter-bench",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Functional Trainer - Weight Stack",
-          "handle": "functional-trainer-weight-stack",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Functional Trainer - Weight Stack",
-          "handle": "functional-trainer-weight-stack",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Rubber Coated Iron Weight Plate Sets",
-          "handle": "rubber-coated-iron-weight-plate-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Rubber Coated Iron Weight Plate Sets",
-          "handle": "rubber-coated-iron-weight-plate-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Weightlifting Platform",
-          "handle": "weightlifting-platform",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Weightlifting Platform",
-          "handle": "weightlifting-platform",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Deadlift Platform Bamboo Insert (Left)",
-          "handle": "deadlift-platform-bamboo-insert-left",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Deadlift Platform Bamboo Insert (Left)",
-          "handle": "deadlift-platform-bamboo-insert-left",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Wall or Rack Mounted Bench Hanger",
-          "handle": "wall-mounted-bench-hanger",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Wall or Rack Mounted Bench Hanger",
-          "handle": "wall-mounted-bench-hanger",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Flags",
-          "handle": "flags",
-          "detail": "$29.99 → $19.99 ($10.00 cheaper)"
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 12 → 14."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 65 → 70."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "taxonomy",
-          "handle": null,
-          "detail": "Audit rule \"taxonomy\" moved 118 → 119."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 14,
-        "fake-sale": 3,
-        "oos-published": 70,
         "taxonomy": 119,
         "specs-hidden": 92,
         "missing-sku": 10,
