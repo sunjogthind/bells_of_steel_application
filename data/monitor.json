@@ -1,6 +1,289 @@
 {
-  "generated_at": "2026-12-08T02:39:42.321Z",
+  "generated_at": "2026-12-08T23:49:46.492Z",
   "runs": [
+    {
+      "at": "2026-12-08T23:49:46.151Z",
+      "date": "2026-12-08",
+      "baseline": false,
+      "comparedTo": "2026-12-08T02:39:42.059Z",
+      "productCount": 492,
+      "changeCount": 36,
+      "bySeverity": {
+        "alert": 7,
+        "notable": 16,
+        "good": 5,
+        "info": 8
+      },
+      "changes": [
+        {
+          "kind": "added",
+          "severity": "info",
+          "title": "Mega Rack Builder: Hydra + Manticore",
+          "detail": "New product in the feed at $0.00.",
+          "handle": "mega-rack-builder-hydra-manticore"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-squat-stand-prebuilt",
+          "detail": "$834.95 → $874.94 (+$39.99)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt",
+          "detail": "$1759.87 → $1799.86 (+$39.99)"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Gym Storage Builder",
+          "handle": "gym-storage-builder",
+          "detail": "$257.99 → $302.99 (+$45.00)"
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Gym Storage Builder",
+          "handle": "gym-storage-builder",
+          "detail": "Resolved: type_missing."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Oblivyon Tower - 3\" x 3” Cable Tower",
+          "handle": "oblivyon-tower-3x3-cable-tower",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "All-Black Bumper Plate Sets",
+          "handle": "all-black-bumper-plate-sets",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "All-Black Bumper Plate Sets",
+          "handle": "all-black-bumper-plate-sets",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Rubber Coated Iron Weight Plate Sets",
+          "handle": "rubber-coated-iron-weight-plate-sets",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Rubber Coated Iron Weight Plate Sets",
+          "handle": "rubber-coated-iron-weight-plate-sets",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Folding Power Rack Builder (3\" x 3\", 1\" Holes)",
+          "handle": "manctiore-folding-power-rack-builder",
+          "detail": "$1126.99 → $1324.99 (+$198.00)"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Fat Bar - Straight Handle Bar",
+          "handle": "fat-bar-straight-handle-bar",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Fat Bar - Straight Handle Bar",
+          "handle": "fat-bar-straight-handle-bar",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Flat Foot Power Rack Builder (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-flat-foot-power-rack-builder",
+          "detail": "$1172.99 → $1379.99 (+$207.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Collegiate Power Rack Builder (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-collegiate-power-rack-builder",
+          "detail": "$1104.99 → $1299.99 (+$195.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Half Rack Builder (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-builder",
+          "detail": "$1134.99 → $1334.99 (+$200.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Squat Stand Builder (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-squat-stand-builder",
+          "detail": "$675.99 → $794.99 (+$119.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Four Post Power Rack Builder (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-four-post-power-rack-builder",
+          "detail": "$871.99 → $1024.99 (+$153.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Folding Half Rack Builder (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-folding-half-rack-builder",
+          "detail": "$726.99 → $854.99 (+$128.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Six Post Power Rack Builder (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-six-post-power-rack-builder",
+          "detail": "$1262.99 → $1484.99 (+$222.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Collegiate Power Rack Builder (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-builder",
+          "detail": "$951.99 → $1119.99 (+$168.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Squat Stand Builder (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-builder",
+          "detail": "$488.99 → $574.99 (+$86.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Half Rack Builder (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-builder",
+          "detail": "$841.99 → $989.99 (+$148.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Four Post Power Rack Builder (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-four-post-power-rack-builder",
+          "detail": "$739.99 → $869.99 (+$130.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Roc Foldable 2 Post Cage Builder (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-two-post-cage-builder",
+          "detail": "$569.99 → $669.99 (+$100.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Roc Foldable 4 Post Cage Builder (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-four-post-cage-builder",
+          "detail": "$913.99 → $1074.99 (+$161.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Six Post Power Rack Builder (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-six-post-power-rack-builder",
+          "detail": "$1072.99 → $1261.99 (+$189.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Flat Foot Power Rack Builder (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-3-x-3-inch-flat-foot-power-rack",
+          "detail": "$866.99 → $1019.99 (+$153.00)"
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "zero-price",
+          "handle": null,
+          "detail": "Audit rule \"zero-price\" moved 8 → 9."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "zero-weight",
+          "handle": null,
+          "detail": "Audit rule \"zero-weight\" moved 43 → 42."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "compat-graph",
+          "handle": null,
+          "detail": "Audit rule \"compat-graph\" moved 5 → 6."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "fake-sale",
+          "handle": null,
+          "detail": "Audit rule \"fake-sale\" moved 953 → 972."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "thin-description",
+          "handle": null,
+          "detail": "Audit rule \"thin-description\" moved 28 → 29."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "no-images",
+          "handle": null,
+          "detail": "Audit rule \"no-images\" moved 2 → 3."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 972,
+        "oos-published": 82,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 3
+      }
+    },
     {
       "at": "2026-12-08T02:39:42.059Z",
       "date": "2026-12-08",
@@ -6348,44 +6631,6 @@
           "title": "Rubber Coated Iron Weight Plate Sets",
           "handle": "rubber-coated-iron-weight-plate-sets",
           "detail": "Resolved: all_variants_oos."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 13,
-        "fake-sale": 3,
-        "oos-published": 72,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-07T17:53:29.626Z",
-      "date": "2026-11-07",
-      "baseline": false,
-      "comparedTo": "2026-11-06T19:44:20.972Z",
-      "productCount": 493,
-      "changeCount": 1,
-      "bySeverity": {
-        "alert": 0,
-        "notable": 0,
-        "good": 0,
-        "info": 1
-      },
-      "changes": [
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Fitness Sandbag Sets",
-          "handle": "sandbag-sets",
-          "detail": "$181.99 → $186.99 (+$5.00)"
         }
       ],
       "rules": {
