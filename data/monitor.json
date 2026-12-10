@@ -1,6 +1,156 @@
 {
-  "generated_at": "2026-12-08T23:49:46.492Z",
+  "generated_at": "2026-12-10T03:47:29.481Z",
   "runs": [
+    {
+      "at": "2026-12-10T03:47:29.181Z",
+      "date": "2026-12-10",
+      "baseline": false,
+      "comparedTo": "2026-12-08T23:49:46.151Z",
+      "productCount": 492,
+      "changeCount": 17,
+      "bySeverity": {
+        "alert": 2,
+        "notable": 0,
+        "good": 7,
+        "info": 8
+      },
+      "changes": [
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Rotational Pulley",
+          "handle": "human-trainer-rotational-pulley-kit",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Rotational Pulley",
+          "handle": "human-trainer-rotational-pulley-kit",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Fat Bar - Lat Pulldown Bar",
+          "handle": "fat-bar-lat-pulldown-bar",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Fat Bar - Lat Pulldown Bar",
+          "handle": "fat-bar-lat-pulldown-bar",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Half Rack Conversion Kits",
+          "handle": "half-rack-conversion-kits",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Half Rack Conversion Kits",
+          "handle": "half-rack-conversion-kits",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Kolossyem Rack",
+          "handle": "kolossyem-rack",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Kolossyem Rack",
+          "handle": "kolossyem-rack",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Swivel Shackles",
+          "handle": "swivel-shackles",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Swivel Shackles",
+          "handle": "swivel-shackles",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Rubber Coated Iron Weight Plate Sets",
+          "handle": "rubber-coated-iron-weight-plate-sets",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Rubber Coated Iron Weight Plate Sets",
+          "handle": "rubber-coated-iron-weight-plate-sets",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Wall or Rack Mounted Bench Hanger",
+          "handle": "wall-mounted-bench-hanger",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Wall or Rack Mounted Bench Hanger",
+          "handle": "wall-mounted-bench-hanger",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 82 → 78."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 972,
+        "oos-published": 78,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 3
+      }
+    },
     {
       "at": "2026-12-08T23:49:46.151Z",
       "date": "2026-12-08",
@@ -6583,65 +6733,6 @@
         "parts-coverage": 12,
         "fake-sale": 3,
         "oos-published": 80,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-08T18:07:50.161Z",
-      "date": "2026-11-08",
-      "baseline": false,
-      "comparedTo": "2026-11-07T17:53:29.626Z",
-      "productCount": 493,
-      "changeCount": 4,
-      "bySeverity": {
-        "alert": 1,
-        "notable": 0,
-        "good": 1,
-        "info": 2
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Specialty Bar Bundle",
-          "handle": "specialty-bar-bundle",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Specialty Bar Bundle",
-          "handle": "specialty-bar-bundle",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Rubber Coated Iron Weight Plate Sets",
-          "handle": "rubber-coated-iron-weight-plate-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Rubber Coated Iron Weight Plate Sets",
-          "handle": "rubber-coated-iron-weight-plate-sets",
-          "detail": "Resolved: all_variants_oos."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 13,
-        "fake-sale": 3,
-        "oos-published": 72,
         "taxonomy": 119,
         "specs-hidden": 92,
         "missing-sku": 10,
