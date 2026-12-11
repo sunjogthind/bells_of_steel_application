@@ -1,6 +1,177 @@
 {
-  "generated_at": "2026-12-10T03:47:29.481Z",
+  "generated_at": "2026-12-11T06:14:35.411Z",
   "runs": [
+    {
+      "at": "2026-12-11T06:14:35.125Z",
+      "date": "2026-12-11",
+      "baseline": false,
+      "comparedTo": "2026-12-10T03:47:29.181Z",
+      "productCount": 492,
+      "changeCount": 20,
+      "bySeverity": {
+        "alert": 2,
+        "notable": 0,
+        "good": 3,
+        "info": 15
+      },
+      "changes": [
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Mega Rack Builder: Hydra + Manticore",
+          "handle": "mega-rack-builder-hydra-manticore",
+          "detail": "Resolved: no_images."
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "3x3 Cable Tower to Rack Connection Kit",
+          "handle": "3x3-cable-tower-to-rack-connection-kit",
+          "detail": "$129.99 → $116.99 ($13.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Adjustable Macebell",
+          "handle": "adjustable-macebell",
+          "detail": "$219.99 → $197.99 ($22.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Aluminum Handles Pair with Bearings",
+          "handle": "aluminum-handles-pair-with-bearings",
+          "detail": "$34.99 → $30.99 ($4.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Battle Rope",
+          "handle": "battle-rope",
+          "detail": "$139.99 → $125.99 ($14.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Rack Attached Basketball Hoop w/ Ball",
+          "handle": "rack-attached-basketball-hoop",
+          "detail": "$109.99 → $98.99 ($11.00 cheaper)"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Chest Expander",
+          "handle": "chest-expander",
+          "detail": "$94.99 → $84.99 ($10.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Fat Bar - T-Bar Row Cable Attachment",
+          "handle": "fat-bar-t-bar-row-cable-attachment",
+          "detail": "$91.99 → $82.99 ($9.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Meat Hook Deadlift Jack",
+          "handle": "meat-hook-deadlift-jack",
+          "detail": "$69.99 → $62.99 ($7.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Extra Long Tricep Rope Extension (137cm)",
+          "handle": "extra-long-tricep-rope",
+          "detail": "$26.99 → $23.99 ($3.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Glute Ham Slider",
+          "handle": "glute-ham-slider",
+          "detail": "$49.99 → $44.99 ($5.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Camber Bar Attachment - Pair",
+          "handle": "camber-bar-attachment-set",
+          "detail": "$159.99 → $143.99 ($16.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Belt Squat Belt",
+          "handle": "belt-squat-belt",
+          "detail": "$47.99 → $42.99 ($5.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "3 Barbell Wall Rack",
+          "handle": "barbell-wall-rack",
+          "detail": "$99.99 → $89.99 ($10.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "30 D-Handle Bar Cable Attachment with Carabiners",
+          "handle": "d-handle-bar-cable-attachment",
+          "detail": "$79.99 → $71.99 ($8.00 cheaper)"
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "fake-sale",
+          "handle": null,
+          "detail": "Audit rule \"fake-sale\" moved 972 → 16."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 78 → 79."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "no-images",
+          "handle": null,
+          "detail": "Audit rule \"no-images\" moved 3 → 2."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 16,
+        "oos-published": 79,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-10T03:47:29.181Z",
       "date": "2026-12-10",
@@ -6569,170 +6740,6 @@
         "parts-coverage": 13,
         "fake-sale": 3,
         "oos-published": 76,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-09T22:45:27.203Z",
-      "date": "2026-11-09",
-      "baseline": false,
-      "comparedTo": "2026-11-08T18:07:50.161Z",
-      "productCount": 493,
-      "changeCount": 19,
-      "bySeverity": {
-        "alert": 9,
-        "notable": 0,
-        "good": 1,
-        "info": 9
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Two Post Converter Bench",
-          "handle": "hydra-two-post-converter-bench",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Two Post Converter Bench",
-          "handle": "hydra-two-post-converter-bench",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Fitness Sandbag Sets",
-          "handle": "sandbag-sets",
-          "detail": "$186.99 → $188.99 (+$2.00)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Gray Mighty Grip Olympic Weight Plate Sets",
-          "handle": "mighty-grip-plate-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Gray Mighty Grip Olympic Weight Plate Sets",
-          "handle": "mighty-grip-plate-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "NÜOBELL 50 to 80 LB Expansion Kit - Standard (Chrome)",
-          "handle": "nuobell-adjustable-dumbbell-expansion-kit",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "NÜOBELL 50 to 80 LB Expansion Kit - Standard (Chrome)",
-          "handle": "nuobell-adjustable-dumbbell-expansion-kit",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Fat Bar - Straight Handle Bar",
-          "handle": "fat-bar-straight-handle-bar",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Fat Bar - Straight Handle Bar",
-          "handle": "fat-bar-straight-handle-bar",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 13 → 12."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 72 → 80."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 12,
-        "fake-sale": 3,
-        "oos-published": 80,
         "taxonomy": 119,
         "specs-hidden": 92,
         "missing-sku": 10,

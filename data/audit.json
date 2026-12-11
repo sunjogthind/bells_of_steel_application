@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T03:47:29.392Z",
-  "snapshot": "2026-12-10T03:47:29.181Z",
+  "generated_at": "2026-12-11T06:14:35.325Z",
+  "snapshot": "2026-12-11T06:14:35.125Z",
   "scanned": 492,
   "variants": 1585,
   "findings": [
@@ -476,90 +476,90 @@
       "id": "fake-sale",
       "severity": "medium",
       "title": "Compare-at price equals the selling price",
-      "count": 972,
+      "count": 16,
       "unit": "variants",
-      "summary": "972 variants set a compare-at price identical to what the customer actually pays.",
+      "summary": "16 variants set a compare-at price identical to what the customer actually pays.",
       "impact": "Shopify renders compare-at as a struck-through \"was\" price. A struck-through number that matches the real one is a discount claim with no discount behind it, which is both a conversion problem and the kind of thing consumer-protection rules care about.",
       "fix": "Clear compare_at_price wherever it is less than or equal to price, and add it to the same publish-time validation as the weight check.",
       "evidence": [
         {
-          "label": "Drop-In Belt Squat / Stinger Belt Squat",
-          "detail": "price $1999.99 · compare-at $1999.99",
+          "label": "Roc Foldable 4 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "detail": "price $1284.90 · compare-at $1284.90",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/drop-in-belt-squat-stinger-belt-squat"
+            "https://bellsofsteel.com/products/roc-foldable-four-post-cage-prebuilt"
           ]
         },
         {
-          "label": "Drop-In Belt Squat / Stinger Belt Squat",
-          "detail": "price $1899.99 · compare-at $1899.99",
+          "label": "Roc Foldable 2 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "detail": "price $719.95 · compare-at $719.95",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/drop-in-belt-squat-stinger-belt-squat"
+            "https://bellsofsteel.com/products/roc-foldable-two-post-cage-prebuilt"
           ]
         },
         {
-          "label": "Reverse Inverse Hammer 3-in-1 GHD & Nordic Curl Machine",
-          "detail": "price $2349.99 · compare-at $2349.99",
+          "label": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "detail": "price $1724.87 · compare-at $1724.87",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/reverse-inverse-hammer"
+            "https://bellsofsteel.com/products/manticore-collegiate-power-rack-prebuilt"
           ]
         },
         {
-          "label": "Reverse Inverse Hammer 3-in-1 GHD & Nordic Curl Machine",
-          "detail": "price $1799.99 · compare-at $1799.99",
+          "label": "Manticore Folding Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "detail": "price $1474.92 · compare-at $1474.92",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/reverse-inverse-hammer"
+            "https://bellsofsteel.com/products/manctiore-folding-power-rack-prebuilt"
           ]
         },
         {
-          "label": "Reverse Inverse Hammer 3-in-1 GHD & Nordic Curl Machine",
-          "detail": "price $2149.99 · compare-at $2149.99",
+          "label": "Manticore Folding Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "detail": "price $934.95 · compare-at $934.95",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/reverse-inverse-hammer"
+            "https://bellsofsteel.com/products/manticore-folding-half-rack-prebuilt"
           ]
         },
         {
-          "label": "Reverse Inverse Hammer 3-in-1 GHD & Nordic Curl Machine",
-          "detail": "price $1649.99 · compare-at $1649.99",
+          "label": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "detail": "price $1309.89 · compare-at $1309.89",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/reverse-inverse-hammer"
+            "https://bellsofsteel.com/products/hydra-3-x-3-inch-flat-foot-power-rack-prebuilt"
           ]
         },
         {
-          "label": "Reverse Inverse Hammer 3-in-1 GHD & Nordic Curl Machine",
-          "detail": "price $1049.99 · compare-at $1049.99",
+          "label": "Hydra Four Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "detail": "price $1317.89 · compare-at $1317.89",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/reverse-inverse-hammer"
+            "https://bellsofsteel.com/products/hydra-four-post-power-rack-prebuilt"
           ]
         },
         {
-          "label": "T-Bar Row Platform & Bench Spotter Platform",
-          "detail": "price $479.99 · compare-at $479.99",
+          "label": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
+          "detail": "price $874.94 · compare-at $874.94",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/bench-spotter-deck-t-bar-row-platform"
+            "https://bellsofsteel.com/products/manticore-squat-stand-prebuilt"
           ]
         },
         {
-          "label": "Anvil Handles",
-          "detail": "price $179.99 · compare-at $179.99",
+          "label": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "detail": "price $2459.82 · compare-at $2459.82",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/anvil-handles"
+            "https://bellsofsteel.com/products/manticore-six-post-power-rack-prebuilt"
           ]
         },
         {
-          "label": "Selfie Sentinel - Magnetic Rack Phone Holder",
-          "detail": "price $24.99 · compare-at $24.99",
+          "label": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "detail": "price $1644.89 · compare-at $1644.89",
           "delta": "no actual discount",
           "links": [
-            "https://bellsofsteel.com/products/selfie-sentinel"
+            "https://bellsofsteel.com/products/manticore-flat-foot-power-rack-prebuilt"
           ]
         }
       ]
@@ -568,9 +568,9 @@
       "id": "oos-published",
       "severity": "medium",
       "title": "Products are published with every variant out of stock",
-      "count": 78,
+      "count": 79,
       "unit": "products",
-      "summary": "78 products have no purchasable variant but remain live in the storefront feed.",
+      "summary": "79 products have no purchasable variant but remain live in the storefront feed.",
       "impact": "These pages still absorb ad clicks, still rank, and still take up crawl budget, and every visit that reaches one converts at zero. They are also the pages most likely to generate a \"when is this back?\" ticket.",
       "fix": "Auto-route sustained zero-inventory products to a back-in-stock capture page rather than leaving a dead add-to-cart button.",
       "evidence": [
@@ -876,20 +876,12 @@
       "id": "no-images",
       "severity": "low",
       "title": "Products with no image at all",
-      "count": 3,
+      "count": 2,
       "unit": "products",
-      "summary": "3 products ship zero images.",
+      "summary": "2 products ship zero images.",
       "impact": "An image-less product page effectively does not convert, and image is a required field in most shopping feeds.",
       "fix": "Add photography or unpublish.",
       "evidence": [
-        {
-          "label": "Mega Rack Builder: Hydra + Manticore",
-          "detail": "0 images",
-          "delta": "",
-          "links": [
-            "https://bellsofsteel.com/products/mega-rack-builder-hydra-manticore"
-          ]
-        },
         {
           "label": "3 Layer Band Peg - Deadlift Platform",
           "detail": "0 images",
