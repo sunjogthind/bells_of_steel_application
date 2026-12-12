@@ -1,6 +1,100 @@
 {
-  "generated_at": "2026-12-11T06:14:35.411Z",
+  "generated_at": "2026-12-12T06:12:59.191Z",
   "runs": [
+    {
+      "at": "2026-12-12T06:12:58.905Z",
+      "date": "2026-12-12",
+      "baseline": false,
+      "comparedTo": "2026-12-11T06:14:35.125Z",
+      "productCount": 492,
+      "changeCount": 9,
+      "bySeverity": {
+        "alert": 1,
+        "notable": 0,
+        "good": 4,
+        "info": 4
+      },
+      "changes": [
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
+          "handle": "kraken-manticore-6-post-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
+          "handle": "kraken-manticore-6-post-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Weightlifting Platform Prebuilts",
+          "handle": "weightlifting-platform-prebuilts",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Weightlifting Platform Prebuilts",
+          "handle": "weightlifting-platform-prebuilts",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "1 Layer Band Peg - Deadlift Platform",
+          "handle": "1-layer-band-peg-deadlift-platform",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "1 Layer Band Peg - Deadlift Platform",
+          "handle": "1-layer-band-peg-deadlift-platform",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Deadlift Platform Bamboo Insert (Left)",
+          "handle": "deadlift-platform-bamboo-insert-left",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Deadlift Platform Bamboo Insert (Left)",
+          "handle": "deadlift-platform-bamboo-insert-left",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 79 → 77."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 16,
+        "oos-published": 77,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-11T06:14:35.125Z",
       "date": "2026-12-11",
@@ -6611,135 +6705,6 @@
         "parts-coverage": 12,
         "fake-sale": 3,
         "oos-published": 88,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-10T20:03:53.609Z",
-      "date": "2026-11-10",
-      "baseline": false,
-      "comparedTo": "2026-11-09T22:45:27.203Z",
-      "productCount": 493,
-      "changeCount": 14,
-      "bySeverity": {
-        "alert": 2,
-        "notable": 0,
-        "good": 6,
-        "info": 6
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Gray Mighty Grip Olympic Weight Plate Sets",
-          "handle": "mighty-grip-plate-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Gray Mighty Grip Olympic Weight Plate Sets",
-          "handle": "mighty-grip-plate-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Black Mighty Grip Olympic Weight Plate Sets",
-          "handle": "black-mighty-grip-iron-plate-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Black Mighty Grip Olympic Weight Plate Sets",
-          "handle": "black-mighty-grip-iron-plate-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Rubber Coated Iron Weight Plate Sets",
-          "handle": "rubber-coated-iron-weight-plate-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Rubber Coated Iron Weight Plate Sets",
-          "handle": "rubber-coated-iron-weight-plate-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 12 → 13."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 80 → 76."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 13,
-        "fake-sale": 3,
-        "oos-published": 76,
         "taxonomy": 119,
         "specs-hidden": 92,
         "missing-sku": 10,
