@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-12T06:12:59.191Z",
+  "generated_at": "2026-12-13T04:57:13.111Z",
   "runs": [
+    {
+      "at": "2026-12-13T04:57:12.556Z",
+      "date": "2026-12-13",
+      "baseline": false,
+      "comparedTo": "2026-12-12T06:12:58.905Z",
+      "productCount": 492,
+      "changeCount": 7,
+      "bySeverity": {
+        "alert": 4,
+        "notable": 0,
+        "good": 0,
+        "info": 3
+      },
+      "changes": [
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Kolossyem Rack",
+          "handle": "kolossyem-rack",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Kolossyem Rack",
+          "handle": "kolossyem-rack",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Adjustable Utility Bench",
+          "handle": "adjustable-utility-bench",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Adjustable Utility Bench",
+          "handle": "adjustable-utility-bench",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Monolift Rack Attachment",
+          "handle": "monolift-attachment",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Monolift Rack Attachment",
+          "handle": "monolift-attachment",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 77 → 80."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 16,
+        "oos-published": 80,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-12T06:12:58.905Z",
       "date": "2026-12-12",
@@ -6492,219 +6572,6 @@
         "parts-coverage": 12,
         "fake-sale": 3,
         "oos-published": 91,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-11T19:54:07.045Z",
-      "date": "2026-11-11",
-      "baseline": false,
-      "comparedTo": "2026-11-10T20:03:53.609Z",
-      "productCount": 493,
-      "changeCount": 26,
-      "bySeverity": {
-        "alert": 13,
-        "notable": 0,
-        "good": 1,
-        "info": 12
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
-          "handle": "kraken-manticore-6-post-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
-          "handle": "kraken-manticore-6-post-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Residential Bumper Plate Tree",
-          "handle": "residential-bumper-plate-tree",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Residential Bumper Plate Tree",
-          "handle": "residential-bumper-plate-tree",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Black Mighty Grip Olympic Weight Plate Sets",
-          "handle": "black-mighty-grip-iron-plate-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Black Mighty Grip Olympic Weight Plate Sets",
-          "handle": "black-mighty-grip-iron-plate-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 13 → 12."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 76 → 88."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 12,
-        "fake-sale": 3,
-        "oos-published": 88,
         "taxonomy": 119,
         "specs-hidden": 92,
         "missing-sku": 10,
