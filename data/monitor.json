@@ -1,6 +1,100 @@
 {
-  "generated_at": "2026-12-14T04:00:49.677Z",
+  "generated_at": "2026-12-15T10:22:25.192Z",
   "runs": [
+    {
+      "at": "2026-12-15T10:22:24.571Z",
+      "date": "2026-12-15",
+      "baseline": false,
+      "comparedTo": "2026-12-14T04:00:48.687Z",
+      "productCount": 492,
+      "changeCount": 9,
+      "bySeverity": {
+        "alert": 4,
+        "notable": 0,
+        "good": 1,
+        "info": 4
+      },
+      "changes": [
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Fat Bar - Lat Pulldown Bar",
+          "handle": "fat-bar-lat-pulldown-bar",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Fat Bar - Lat Pulldown Bar",
+          "handle": "fat-bar-lat-pulldown-bar",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Aluminum Technique Barbell",
+          "handle": "technique-ball",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Aluminum Technique Barbell",
+          "handle": "technique-ball",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Short Rackable Barbell",
+          "handle": "short-rackable-barbell",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Short Rackable Barbell",
+          "handle": "short-rackable-barbell",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "5 Barbell Holder",
+          "handle": "barbell-floor-stand",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "5 Barbell Holder",
+          "handle": "barbell-floor-stand",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 82 → 84."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 16,
+        "oos-published": 84,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-14T04:00:48.687Z",
       "date": "2026-12-14",
@@ -6352,128 +6446,6 @@
         "parts-coverage": 12,
         "fake-sale": 3,
         "oos-published": 91,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-13T20:07:29.352Z",
-      "date": "2026-11-13",
-      "baseline": false,
-      "comparedTo": "2026-11-12T20:30:39.952Z",
-      "productCount": 493,
-      "changeCount": 13,
-      "bySeverity": {
-        "alert": 1,
-        "notable": 0,
-        "good": 6,
-        "info": 6
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt-hgb",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt-hgb",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Weightlifting Chain Sets",
-          "handle": "weightlifting-chain-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Weightlifting Chain Sets",
-          "handle": "weightlifting-chain-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Fat Bar - Straight Handle Bar",
-          "handle": "fat-bar-straight-handle-bar",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Fat Bar - Straight Handle Bar",
-          "handle": "fat-bar-straight-handle-bar",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 91 → 87."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 12,
-        "fake-sale": 3,
-        "oos-published": 87,
         "taxonomy": 119,
         "specs-hidden": 92,
         "missing-sku": 10,
