@@ -1,6 +1,163 @@
 {
-  "generated_at": "2026-12-15T10:22:25.192Z",
+  "generated_at": "2026-12-16T06:10:42.964Z",
   "runs": [
+    {
+      "at": "2026-12-16T06:10:42.532Z",
+      "date": "2026-12-16",
+      "baseline": false,
+      "comparedTo": "2026-12-15T10:22:24.571Z",
+      "productCount": 491,
+      "changeCount": 18,
+      "bySeverity": {
+        "alert": 2,
+        "notable": 0,
+        "good": 7,
+        "info": 9
+      },
+      "changes": [
+        {
+          "kind": "removed",
+          "severity": "info",
+          "title": "Multi-Purpose Olympic Barbell – The Utility Bar",
+          "detail": "No longer present in the storefront feed.",
+          "handle": "multi-purpose-barbell-utility-bar"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Fat Bar - Lat Pulldown Bar",
+          "handle": "fat-bar-lat-pulldown-bar",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Fat Bar - Lat Pulldown Bar",
+          "handle": "fat-bar-lat-pulldown-bar",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Pandemonium Squat – 3-in-1 Pendulum Squat / Calf Press / Viking Press Machine",
+          "handle": "pandemonium-squat",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Pandemonium Squat – 3-in-1 Pendulum Squat / Calf Press / Viking Press Machine",
+          "handle": "pandemonium-squat",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "NÜOBELL-S Floor Stand",
+          "handle": "nuobell-s-floor-stand",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "NÜOBELL-S Floor Stand",
+          "handle": "nuobell-s-floor-stand",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
+          "handle": "kraken-manticore-6-post-prebuilt",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
+          "handle": "kraken-manticore-6-post-prebuilt",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Weightlifting Platform Prebuilts",
+          "handle": "weightlifting-platform-prebuilts",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Weightlifting Platform Prebuilts",
+          "handle": "weightlifting-platform-prebuilts",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Deadlift Platform Bamboo Insert (Left)",
+          "handle": "deadlift-platform-bamboo-insert-left",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Deadlift Platform Bamboo Insert (Left)",
+          "handle": "deadlift-platform-bamboo-insert-left",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Adjustable Utility Bench",
+          "handle": "adjustable-utility-bench",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Adjustable Utility Bench",
+          "handle": "adjustable-utility-bench",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Short Rackable Barbell",
+          "handle": "short-rackable-barbell",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Short Rackable Barbell",
+          "handle": "short-rackable-barbell",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 84 → 79."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 16,
+        "oos-published": 79,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-15T10:22:24.571Z",
       "date": "2026-12-15",
@@ -6315,128 +6472,6 @@
         "info": 0
       },
       "changes": [],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 12,
-        "fake-sale": 3,
-        "oos-published": 91,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-14T18:33:06.866Z",
-      "date": "2026-11-14",
-      "baseline": false,
-      "comparedTo": "2026-11-13T20:07:29.352Z",
-      "productCount": 493,
-      "changeCount": 13,
-      "bySeverity": {
-        "alert": 6,
-        "notable": 0,
-        "good": 1,
-        "info": 6
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-half-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Calibrated Powerlifting Plates - KG Sets",
-          "handle": "calibrated-powerlifiting-plates-kg-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Calibrated Powerlifting Plates - KG Sets",
-          "handle": "calibrated-powerlifiting-plates-kg-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Adjustable Wall Or Ceiling Mounted Pull Up Bar",
-          "handle": "adjustable-mounted-pull-up-bar",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Adjustable Wall Or Ceiling Mounted Pull Up Bar",
-          "handle": "adjustable-mounted-pull-up-bar",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 87 → 91."
-        }
-      ],
       "rules": {
         "duplicate-pricing": 16,
         "zero-price": 15,
