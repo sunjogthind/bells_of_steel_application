@@ -1,6 +1,114 @@
 {
-  "generated_at": "2026-12-16T06:10:42.964Z",
+  "generated_at": "2026-12-16T21:26:26.407Z",
   "runs": [
+    {
+      "at": "2026-12-16T21:26:26.091Z",
+      "date": "2026-12-16",
+      "baseline": false,
+      "comparedTo": "2026-12-16T06:10:42.532Z",
+      "productCount": 491,
+      "changeCount": 11,
+      "bySeverity": {
+        "alert": 1,
+        "notable": 0,
+        "good": 5,
+        "info": 5
+      },
+      "changes": [
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt-hgb",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt-hgb",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 79 → 76."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 16,
+        "oos-published": 76,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-16T06:10:42.532Z",
       "date": "2026-12-16",
@@ -6451,36 +6559,6 @@
         "parts-coverage": 12,
         "fake-sale": 3,
         "oos-published": 92,
-        "taxonomy": 119,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-15T19:09:23.557Z",
-      "date": "2026-11-15",
-      "baseline": false,
-      "comparedTo": "2026-11-14T18:33:06.866Z",
-      "productCount": 493,
-      "changeCount": 0,
-      "bySeverity": {
-        "alert": 0,
-        "notable": 0,
-        "good": 0,
-        "info": 0
-      },
-      "changes": [],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 12,
-        "fake-sale": 3,
-        "oos-published": 91,
         "taxonomy": 119,
         "specs-hidden": 92,
         "missing-sku": 10,
