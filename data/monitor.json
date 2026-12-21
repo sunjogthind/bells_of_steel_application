@@ -1,6 +1,226 @@
 {
-  "generated_at": "2026-12-20T17:32:16.140Z",
+  "generated_at": "2026-12-21T21:20:09.444Z",
   "runs": [
+    {
+      "at": "2026-12-21T21:20:09.115Z",
+      "date": "2026-12-21",
+      "baseline": false,
+      "comparedTo": "2026-12-20T17:32:15.865Z",
+      "productCount": 490,
+      "changeCount": 27,
+      "bySeverity": {
+        "alert": 4,
+        "notable": 0,
+        "good": 4,
+        "info": 19
+      },
+      "changes": [
+        {
+          "kind": "removed",
+          "severity": "info",
+          "title": "All-in-One Trainer - OLD Version on Clearance",
+          "detail": "No longer present in the storefront feed.",
+          "handle": "all-in-one-trainer-old"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "3x3 Cable Tower to Rack Connection Kit",
+          "handle": "3x3-cable-tower-to-rack-connection-kit",
+          "detail": "$116.99 → $129.99 (+$13.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Adjustable Macebell",
+          "handle": "adjustable-macebell",
+          "detail": "$197.99 → $219.99 (+$22.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Aluminum Handles Pair with Bearings",
+          "handle": "aluminum-handles-pair-with-bearings",
+          "detail": "$30.99 → $34.99 (+$4.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Battle Rope",
+          "handle": "battle-rope",
+          "detail": "$125.99 → $139.99 (+$14.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Rack Attached Basketball Hoop w/ Ball",
+          "handle": "rack-attached-basketball-hoop",
+          "detail": "$98.99 → $109.99 (+$11.00)"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "1 Layer Deadlift Platform Hardware (Corners, Ground Tabs & Fasteners)",
+          "handle": "1-layer-deadlift-platform-hardware-corners-ground-tabs-fasteners",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "1 Layer Deadlift Platform Hardware (Corners, Ground Tabs & Fasteners)",
+          "handle": "1-layer-deadlift-platform-hardware-corners-ground-tabs-fasteners",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Chest Expander",
+          "handle": "chest-expander",
+          "detail": "$84.99 → $94.99 (+$10.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Fat Bar - T-Bar Row Cable Attachment",
+          "handle": "fat-bar-t-bar-row-cable-attachment",
+          "detail": "$82.99 → $91.99 (+$9.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Meat Hook Deadlift Jack",
+          "handle": "meat-hook-deadlift-jack",
+          "detail": "$62.99 → $69.99 (+$7.00)"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Blitz Air Rower",
+          "handle": "blitz-air-rower",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Blitz Air Rower",
+          "handle": "blitz-air-rower",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Extra Long Tricep Rope Extension (137cm)",
+          "handle": "extra-long-tricep-rope",
+          "detail": "$23.99 → $26.99 (+$3.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Glute Ham Slider",
+          "handle": "glute-ham-slider",
+          "detail": "$44.99 → $49.99 (+$5.00)"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Foam Roller Storage",
+          "handle": "foam-roller-storage",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Foam Roller Storage",
+          "handle": "foam-roller-storage",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Camber Bar Attachment - Pair",
+          "handle": "camber-bar-attachment-set",
+          "detail": "$143.99 → $159.99 (+$16.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Belt Squat Belt",
+          "handle": "belt-squat-belt",
+          "detail": "$42.99 → $47.99 (+$5.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "3 Barbell Wall Rack",
+          "handle": "barbell-wall-rack",
+          "detail": "$89.99 → $99.99 (+$10.00)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "30 D-Handle Bar Cable Attachment with Carabiners",
+          "handle": "d-handle-bar-cable-attachment",
+          "detail": "$71.99 → $79.99 (+$8.00)"
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "zero-weight",
+          "handle": null,
+          "detail": "Audit rule \"zero-weight\" moved 42 → 41."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "parts-coverage",
+          "handle": null,
+          "detail": "Audit rule \"parts-coverage\" moved 12 → 13."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "fake-sale",
+          "handle": null,
+          "detail": "Audit rule \"fake-sale\" moved 16 → 35."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 74 → 73."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 9,
+        "zero-weight": 41,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 35,
+        "oos-published": 73,
+        "taxonomy": 115,
+        "specs-hidden": 97,
+        "missing-sku": 4,
+        "thin-description": 29,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-20T17:32:15.865Z",
       "date": "2026-12-20",
@@ -6216,177 +6436,6 @@
         "specs-hidden": 92,
         "missing-sku": 9,
         "thin-description": 34,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-20T20:48:35.570Z",
-      "date": "2026-11-20",
-      "baseline": false,
-      "comparedTo": "2026-11-19T21:02:20.003Z",
-      "productCount": 494,
-      "changeCount": 20,
-      "bySeverity": {
-        "alert": 1,
-        "notable": 0,
-        "good": 10,
-        "info": 9
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Agility Ladder and Leg Cord Bundle",
-          "handle": "human-trainer-agility-ladder-and-leg-cord-bundle",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Agility Ladder and Leg Cord Bundle",
-          "handle": "human-trainer-agility-ladder-and-leg-cord-bundle",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Functional Trainer - Weight Stack",
-          "handle": "functional-trainer-weight-stack",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Functional Trainer - Weight Stack",
-          "handle": "functional-trainer-weight-stack",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
-          "handle": "kraken-manticore-6-post-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
-          "handle": "kraken-manticore-6-post-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Calibrated Powerlifting Plates - LB Sets",
-          "handle": "calibrated-powerlifiting-plates-lb-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Calibrated Powerlifting Plates - LB Sets",
-          "handle": "calibrated-powerlifiting-plates-lb-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Black Mighty Grip Olympic Weight Plate Sets",
-          "handle": "black-mighty-grip-iron-plate-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Black Mighty Grip Olympic Weight Plate Sets",
-          "handle": "black-mighty-grip-iron-plate-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 13 → 14."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 87 → 78."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 15,
-        "zero-weight": 45,
-        "vendor-corrupt": 8,
-        "compat-graph": 5,
-        "parts-coverage": 14,
-        "fake-sale": 4,
-        "oos-published": 78,
-        "taxonomy": 110,
-        "specs-hidden": 92,
-        "missing-sku": 10,
-        "thin-description": 35,
         "no-images": 2
       }
     }

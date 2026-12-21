@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:32:16.002Z",
+  "generated_at": "2026-12-21T21:20:09.277Z",
   "productCount": 29,
   "partCount": 68,
   "parts": [
@@ -854,6 +854,12 @@
       "type": "Strength Machine",
       "priceCents": 114999,
       "url": "https://bellsofsteel.com/products/belt-squat-machine"
+    },
+    {
+      "title": "Blitz Air Rower",
+      "type": "Cardio Machine",
+      "priceCents": 109999,
+      "url": "https://bellsofsteel.com/products/blitz-air-rower"
     },
     {
       "title": "Hydra Four Post Converter Bench",
