@@ -1,6 +1,170 @@
 {
-  "generated_at": "2026-12-21T21:20:09.444Z",
+  "generated_at": "2026-12-22T19:41:54.587Z",
   "runs": [
+    {
+      "at": "2026-12-22T19:41:54.225Z",
+      "date": "2026-12-22",
+      "baseline": false,
+      "comparedTo": "2026-12-21T21:20:09.115Z",
+      "productCount": 488,
+      "changeCount": 19,
+      "bySeverity": {
+        "alert": 5,
+        "notable": 0,
+        "good": 6,
+        "info": 8
+      },
+      "changes": [
+        {
+          "kind": "removed",
+          "severity": "info",
+          "title": "Ultimate Backyard Training Bundle",
+          "detail": "No longer present in the storefront feed.",
+          "handle": "ultimate-backyard-gym-bundle"
+        },
+        {
+          "kind": "removed",
+          "severity": "info",
+          "title": "Bells of Steel Training App",
+          "detail": "No longer present in the storefront feed.",
+          "handle": "bos-training-app"
+        },
+        {
+          "kind": "removed",
+          "severity": "info",
+          "title": "Online Coaching",
+          "detail": "No longer present in the storefront feed.",
+          "handle": "online-coaching"
+        },
+        {
+          "kind": "added",
+          "severity": "info",
+          "title": "Weightlifting Platform",
+          "detail": "New product in the feed at $0.00.",
+          "handle": "weightlifting-platform"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Two Post Converter Bench",
+          "handle": "manticore-two-post-converter-bench",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Manticore Two Post Converter Bench",
+          "handle": "manticore-two-post-converter-bench",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Divider for Bumper Plate Shelf (Pack of 3)",
+          "handle": "divider-for-bumper-plate-shelf",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Divider for Bumper Plate Shelf (Pack of 3)",
+          "handle": "divider-for-bumper-plate-shelf",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "KG Competition Bumper Plate Sets",
+          "handle": "kg-competition-bumper-plate-sets",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "KG Competition Bumper Plate Sets",
+          "handle": "kg-competition-bumper-plate-sets",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "zero-price",
+          "handle": null,
+          "detail": "Audit rule \"zero-price\" moved 9 → 10."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "zero-weight",
+          "handle": null,
+          "detail": "Audit rule \"zero-weight\" moved 41 → 40."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "parts-coverage",
+          "handle": null,
+          "detail": "Audit rule \"parts-coverage\" moved 13 → 14."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "taxonomy",
+          "handle": null,
+          "detail": "Audit rule \"taxonomy\" moved 115 → 113."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "specs-hidden",
+          "handle": null,
+          "detail": "Audit rule \"specs-hidden\" moved 97 → 96."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "missing-sku",
+          "handle": null,
+          "detail": "Audit rule \"missing-sku\" moved 4 → 3."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "thin-description",
+          "handle": null,
+          "detail": "Audit rule \"thin-description\" moved 29 → 30."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 10,
+        "zero-weight": 40,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 14,
+        "fake-sale": 35,
+        "oos-published": 73,
+        "taxonomy": 113,
+        "specs-hidden": 96,
+        "missing-sku": 3,
+        "thin-description": 30,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-21T21:20:09.115Z",
       "date": "2026-12-21",
@@ -6051,387 +6215,6 @@
         "parts-coverage": 12,
         "fake-sale": 4,
         "oos-published": 83,
-        "taxonomy": 110,
-        "specs-hidden": 92,
-        "missing-sku": 9,
-        "thin-description": 34,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-21T19:51:30.370Z",
-      "date": "2026-11-21",
-      "baseline": false,
-      "comparedTo": "2026-11-20T20:48:35.570Z",
-      "productCount": 493,
-      "changeCount": 50,
-      "bySeverity": {
-        "alert": 3,
-        "notable": 7,
-        "good": 6,
-        "info": 34
-      },
-      "changes": [
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Hydra Trident Station",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "hydra-trident-station-1"
-        },
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Hydra Trident Station",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "hydra-trident-station"
-        },
-        {
-          "kind": "added",
-          "severity": "info",
-          "title": "Hydra Trident Station",
-          "detail": "New product in the feed at $3911.86.",
-          "handle": "hydra-trident-station"
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Rotational Pulley",
-          "handle": "human-trainer-rotational-pulley-kit",
-          "detail": "$89.99 → $37.99 ($52.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Ripcords Premium Resistance Bands",
-          "handle": "ripcords-premium-resistance-bands",
-          "detail": "$13.99 → $6.99 ($7.00 cheaper)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Two Post Converter Bench",
-          "handle": "hydra-two-post-converter-bench",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Two Post Converter Bench",
-          "handle": "hydra-two-post-converter-bench",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "NÜOBELL-S Adjustable Dumbbells",
-          "handle": "nuobell-s-adjustable-dumbbells",
-          "detail": "$1079.99 → $678.97 ($401.02 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Adjustable Forearm Heavy Trainer",
-          "handle": "adjustable-forearm-heavy-trainer",
-          "detail": "$89.99 → $52.99 ($37.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Rack Attached Basketball Hoop w/ Ball",
-          "handle": "rack-attached-basketball-hoop",
-          "detail": "$74.99 → $67.99 ($7.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Smith Machine Rack Attachment",
-          "handle": "smith-machine",
-          "detail": "$224.99 → $103.99 ($121.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Blitz Mountain Climber Treadmill",
-          "handle": "blitz-mountain-climber-treadmill",
-          "detail": "$2559.99 → $1272.97 ($1287.02 cheaper)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Blitz Mountain Climber Treadmill",
-          "handle": "blitz-mountain-climber-treadmill",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Blitz Mountain Climber Treadmill",
-          "handle": "blitz-mountain-climber-treadmill",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Commercial Interchangeable Weight Rack - Components Only",
-          "handle": "commercial-dumbbell-kettlebell-rackk",
-          "detail": "$80.99 → $45.99 ($35.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Plastic Bottom for Adjustable Kettlebell",
-          "handle": "plastic-bottom-for-adjustable-kettlebell",
-          "detail": "$29.99 → $26.99 ($3.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Lever Belt",
-          "handle": "lever-belt",
-          "detail": "$74.99 → $44.99 ($30.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Meat Hook Deadlift Jack",
-          "handle": "meat-hook-deadlift-jack",
-          "detail": "$62.99 → $52.99 ($10.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Pro-Style Lat Bar Cable Attachment 38 Inches",
-          "handle": "parallel-lat-bar",
-          "detail": "$44.99 → $35.99 ($9.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Nylon Adjustable Length Single Handle Cable Attachment",
-          "handle": "nylon-single-handle",
-          "detail": "$6.99 → $4.99 ($2.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "MULTI-PURPOSE V STYLE BAR",
-          "handle": "v-style-bar",
-          "detail": "$29.99 → $26.99 ($3.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Glute Ham Slider",
-          "handle": "glute-ham-slider",
-          "detail": "$34.99 → $15.99 ($19.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Foam Roller Storage",
-          "handle": "foam-roller-storage",
-          "detail": "$125.99 → $113.99 ($12.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Classic Figure 8 Lifting Straps",
-          "handle": "figure-8-lifting-straps",
-          "detail": "$8.99 → $6.99 ($2.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Deadlift Jack with Rollers",
-          "handle": "deadlift-jack",
-          "detail": "$97.99 → $88.99 ($9.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Multi Purpose Close Grip Cable Attachment",
-          "handle": "close-grip-cable-attachment",
-          "detail": "$29.99 → $26.99 ($3.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Camber Bar Attachment - Pair",
-          "handle": "camber-bar-attachment-set",
-          "detail": "$135.99 → $119.99 ($16.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Safety Squat Bar - The SS4",
-          "handle": "safety-squat-bar-ss4",
-          "detail": "$16.99 → $15.99 ($1.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Residential Power Rack (2.3\" x 2.3\", ⅝\" HOLES)",
-          "handle": "residential-power-rack",
-          "detail": "$379.99 → $259.97 ($120.02 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Powder Coated Kettlebells",
-          "handle": "powder-coated-kettlebells",
-          "detail": "$23.99 → $21.99 ($2.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Loadable Dumbbell Handle",
-          "handle": "loadable-dumbbell-handles",
-          "detail": "$84.99 → $58.97 ($26.02 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Olympic Weightlifting Barbell",
-          "handle": "olympic-weightlifting-barbell",
-          "detail": "$259.99 → $232.99 ($27.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Mighty Wrist Wraps",
-          "handle": "mighty-wrist-wraps",
-          "detail": "$14.99 → $10.99 ($4.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Monolift Rack Attachment",
-          "handle": "monolift-attachment",
-          "detail": "$247.99 → $174.97 ($73.02 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Mighty Grip Medicine Balls",
-          "handle": "mighty-grip-medicine-balls",
-          "detail": "$16.97 → $11.99 ($4.98 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Knee Sleeves",
-          "handle": "knee-sleeves",
-          "detail": "$21.99 → $15.99 ($6.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "EZ Curl Bar (54.5\")",
-          "handle": "ez-curl-bar",
-          "detail": "$89.99 → $59.99 ($30.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Urethane Dumbbells",
-          "handle": "urethane-dumbbells",
-          "detail": "$889.99 → $417.97 ($472.02 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Split Squat Leg Roller Rack Attachment",
-          "handle": "split-squat-leg-roller-attachment",
-          "detail": "$67.99 → $61.99 ($6.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Elbow Sleeves",
-          "handle": "elbow-sleeves",
-          "detail": "$21.99 → $14.99 ($7.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Barbell Pads with Straps",
-          "handle": "barbell-pads",
-          "detail": "$9.97 → $6.97 ($3.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Aluminum Pulley Wheels & Upgrade Kits",
-          "handle": "aluminum-pulley-wheels",
-          "detail": "$16.99 → $9.99 ($7.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Premium Rubber Flooring 4' x 6'",
-          "handle": "4-x-6-rubber-floot-mats",
-          "detail": "$63.97 → $48.97 ($15.00 cheaper)"
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "zero-price",
-          "handle": null,
-          "detail": "Audit rule \"zero-price\" moved 15 → 13."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "zero-weight",
-          "handle": null,
-          "detail": "Audit rule \"zero-weight\" moved 45 → 44."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "vendor-corrupt",
-          "handle": null,
-          "detail": "Audit rule \"vendor-corrupt\" moved 8 → 7."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 14 → 12."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 78 → 80."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "missing-sku",
-          "handle": null,
-          "detail": "Audit rule \"missing-sku\" moved 10 → 9."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "thin-description",
-          "handle": null,
-          "detail": "Audit rule \"thin-description\" moved 35 → 34."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 13,
-        "zero-weight": 44,
-        "vendor-corrupt": 7,
-        "compat-graph": 5,
-        "parts-coverage": 12,
-        "fake-sale": 4,
-        "oos-published": 80,
         "taxonomy": 110,
         "specs-hidden": 92,
         "missing-sku": 9,
