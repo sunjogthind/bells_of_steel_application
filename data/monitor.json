@@ -1,6 +1,177 @@
 {
-  "generated_at": "2026-12-22T19:41:54.587Z",
+  "generated_at": "2026-12-23T19:22:40.719Z",
   "runs": [
+    {
+      "at": "2026-12-23T19:22:40.424Z",
+      "date": "2026-12-23",
+      "baseline": false,
+      "comparedTo": "2026-12-22T19:41:54.225Z",
+      "productCount": 490,
+      "changeCount": 20,
+      "bySeverity": {
+        "alert": 2,
+        "notable": 0,
+        "good": 8,
+        "info": 10
+      },
+      "changes": [
+        {
+          "kind": "added",
+          "severity": "info",
+          "title": "Latitude Lat Pulldown Attachment",
+          "detail": "New product in the feed at $129.99.",
+          "handle": "latitude-lat-pulldown-attachment"
+        },
+        {
+          "kind": "added",
+          "severity": "info",
+          "title": "LegLock 3-in-1 Leg Holder, Foot Plate & Step",
+          "detail": "New product in the feed at $229.00.",
+          "handle": "leglock-60"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Divider for Bumper Plate Shelf (Pack of 3)",
+          "handle": "divider-for-bumper-plate-shelf",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Divider for Bumper Plate Shelf (Pack of 3)",
+          "handle": "divider-for-bumper-plate-shelf",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "1 Layer Deadlift Platform Hardware (Corners, Ground Tabs & Fasteners)",
+          "handle": "1-layer-deadlift-platform-hardware-corners-ground-tabs-fasteners",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "1 Layer Deadlift Platform Hardware (Corners, Ground Tabs & Fasteners)",
+          "handle": "1-layer-deadlift-platform-hardware-corners-ground-tabs-fasteners",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "NÜOBELL Floor Stand",
+          "handle": "nuobell-floor-stand",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "NÜOBELL Floor Stand",
+          "handle": "nuobell-floor-stand",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Foam Roller Storage",
+          "handle": "foam-roller-storage",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Foam Roller Storage",
+          "handle": "foam-roller-storage",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "5 Barbell Holder",
+          "handle": "barbell-floor-stand",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "5 Barbell Holder",
+          "handle": "barbell-floor-stand",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 73 → 69."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "taxonomy",
+          "handle": null,
+          "detail": "Audit rule \"taxonomy\" moved 113 → 115."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 10,
+        "zero-weight": 40,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 14,
+        "fake-sale": 35,
+        "oos-published": 69,
+        "taxonomy": 115,
+        "specs-hidden": 96,
+        "missing-sku": 3,
+        "thin-description": 30,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-22T19:41:54.225Z",
       "date": "2026-12-22",
@@ -6139,86 +6310,6 @@
         "specs-hidden": 92,
         "missing-sku": 2,
         "thin-description": 28,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-22T20:00:11.579Z",
-      "date": "2026-11-22",
-      "baseline": false,
-      "comparedTo": "2026-11-21T19:51:30.370Z",
-      "productCount": 493,
-      "changeCount": 7,
-      "bySeverity": {
-        "alert": 4,
-        "notable": 0,
-        "good": 0,
-        "info": 3
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Shoulder Boulder/Chest Fly Attachment",
-          "handle": "shoulder-boulder-chest-fly-attachment",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Shoulder Boulder/Chest Fly Attachment",
-          "handle": "shoulder-boulder-chest-fly-attachment",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Aluminum Technique Barbell",
-          "handle": "technique-ball",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Aluminum Technique Barbell",
-          "handle": "technique-ball",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Foam Roller",
-          "handle": "foam-roller",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Foam Roller",
-          "handle": "foam-roller",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 80 → 83."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 13,
-        "zero-weight": 44,
-        "vendor-corrupt": 7,
-        "compat-graph": 5,
-        "parts-coverage": 12,
-        "fake-sale": 4,
-        "oos-published": 83,
-        "taxonomy": 110,
-        "specs-hidden": 92,
-        "missing-sku": 9,
-        "thin-description": 34,
         "no-images": 2
       }
     }
