@@ -1,6 +1,170 @@
 {
-  "generated_at": "2026-12-23T19:22:40.719Z",
+  "generated_at": "2026-12-24T19:17:51.290Z",
   "runs": [
+    {
+      "at": "2026-12-24T19:17:50.914Z",
+      "date": "2026-12-24",
+      "baseline": false,
+      "comparedTo": "2026-12-23T19:22:40.424Z",
+      "productCount": 491,
+      "changeCount": 19,
+      "bySeverity": {
+        "alert": 4,
+        "notable": 0,
+        "good": 7,
+        "info": 8
+      },
+      "changes": [
+        {
+          "kind": "added",
+          "severity": "info",
+          "title": "All-in-One Trainer - OLD Version on Clearance",
+          "detail": "New product in the feed at $1999.99.",
+          "handle": "all-in-one-trainer-old"
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Utility Flat Bench Pad Spare Parts",
+          "handle": "utility-flat-bench-pad-spare-parts",
+          "detail": "New data issue: type_missing_inferable."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Two Post Converter Bench",
+          "handle": "manticore-two-post-converter-bench",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Manticore Two Post Converter Bench",
+          "handle": "manticore-two-post-converter-bench",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Deadlift Bar",
+          "handle": "deadlift-bar",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Deadlift Bar",
+          "handle": "deadlift-bar",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Kettlebell Rack",
+          "handle": "kettlebell-rack",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Kettlebell Rack",
+          "handle": "kettlebell-rack",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "NÜOBELL Floor Stand",
+          "handle": "nuobell-floor-stand",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "NÜOBELL Floor Stand",
+          "handle": "nuobell-floor-stand",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Recycled Tire Rubber Crumb Filler (40lb Bag)",
+          "handle": "rubber-crumb",
+          "detail": "Resolved: type_missing."
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Flags",
+          "handle": "flags",
+          "detail": "$19.99 → $29.99 (+$10.00)"
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "zero-weight",
+          "handle": null,
+          "detail": "Audit rule \"zero-weight\" moved 40 → 41."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "parts-coverage",
+          "handle": null,
+          "detail": "Audit rule \"parts-coverage\" moved 14 → 13."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 69 → 68."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 10,
+        "zero-weight": 41,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 35,
+        "oos-published": 68,
+        "taxonomy": 115,
+        "specs-hidden": 96,
+        "missing-sku": 3,
+        "thin-description": 30,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-23T19:22:40.424Z",
       "date": "2026-12-23",
@@ -5858,457 +6022,6 @@
         "taxonomy": 115,
         "specs-hidden": 97,
         "missing-sku": 4,
-        "thin-description": 28,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-24T00:26:29.580Z",
-      "date": "2026-11-24",
-      "baseline": false,
-      "comparedTo": "2026-11-22T20:00:11.579Z",
-      "productCount": 486,
-      "changeCount": 62,
-      "bySeverity": {
-        "alert": 24,
-        "notable": 1,
-        "good": 6,
-        "info": 31
-      },
-      "changes": [
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Kraken Cable Tower Rack Attachment",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "kraken-cable-tower-rack-attachment-1"
-        },
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Commercial Interchangeable Weight Rack",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "commercial-interchangeable-weight-rack"
-        },
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Barbell And Plate Custom Set",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "barbell-and-plate-custom-set-1"
-        },
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Dumbbell Bench Combo",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "dumbbell-bench-combo-1"
-        },
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "3 Packs Of Bars",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "3-packs-of-bars-1"
-        },
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Partner Bar Bumper Set",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "partner-bar-bumper-set-1"
-        },
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Apartment Gym Combo",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "apartment-gym-combo-2"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Agility Ladder and Leg Cord Bundle",
-          "handle": "human-trainer-agility-ladder-and-leg-cord-bundle",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Agility Ladder and Leg Cord Bundle",
-          "handle": "human-trainer-agility-ladder-and-leg-cord-bundle",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-squat-stand-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-squat-stand-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-four-post-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-four-post-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-squat-stand-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-squat-stand-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Gym Storage Builder",
-          "handle": "gym-storage-builder",
-          "detail": "New data issue: type_missing."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
-          "handle": "kraken-manticore-6-post-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
-          "handle": "kraken-manticore-6-post-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Foam Soft Plyo Box (16 x 18 x 20)",
-          "handle": "small-foam-plyo-box",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Foam Soft Plyo Box (16 x 18 x 20)",
-          "handle": "small-foam-plyo-box",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Blitz Mountain Climber Treadmill",
-          "handle": "blitz-mountain-climber-treadmill",
-          "detail": "$1272.97 → $2559.99 (+$1287.02)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore BOS Logo Tag (FREE FOR BUILDERS)",
-          "handle": "manticore-logo-tag-free",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore BOS Logo Tag (FREE FOR BUILDERS)",
-          "handle": "manticore-logo-tag-free",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-squat-stand-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-squat-stand-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-six-post-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-four-post-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-four-post-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-collegiate-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-squat-stand-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-squat-stand-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Fat Bar - Olympic Curl Bar Cable Attachment",
-          "handle": "fat-bar-olympic-curl-bar-cable-attachment",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Fat Bar - Olympic Curl Bar Cable Attachment",
-          "handle": "fat-bar-olympic-curl-bar-cable-attachment",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Adjustable Wall Or Ceiling Mounted Pull Up Bar",
-          "handle": "adjustable-mounted-pull-up-bar",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Adjustable Wall Or Ceiling Mounted Pull Up Bar",
-          "handle": "adjustable-mounted-pull-up-bar",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Belt Squat Belt",
-          "handle": "belt-squat-belt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Belt Squat Belt",
-          "handle": "belt-squat-belt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Residential Power Rack (2.3\" x 2.3\", ⅝\" HOLES)",
-          "handle": "residential-power-rack",
-          "detail": "$259.97 → $262.97 (+$3.00)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Belt Squat / Lever Arms Rack Attachment",
-          "handle": "belt-squat-lever-arms-attachment",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Belt Squat / Lever Arms Rack Attachment",
-          "handle": "belt-squat-lever-arms-attachment",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Premium Rubber Flooring 4' x 6'",
-          "handle": "4-x-6-rubber-floot-mats",
-          "detail": "$48.97 → $63.97 (+$15.00)"
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "zero-price",
-          "handle": null,
-          "detail": "Audit rule \"zero-price\" moved 13 → 5."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "zero-weight",
-          "handle": null,
-          "detail": "Audit rule \"zero-weight\" moved 44 → 41."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "vendor-corrupt",
-          "handle": null,
-          "detail": "Audit rule \"vendor-corrupt\" moved 7 → 0."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 83 → 103."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "taxonomy",
-          "handle": null,
-          "detail": "Audit rule \"taxonomy\" moved 110 → 111."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 5,
-        "zero-weight": 41,
-        "vendor-corrupt": 0,
-        "compat-graph": 5,
-        "parts-coverage": 12,
-        "fake-sale": 4,
-        "oos-published": 103,
-        "taxonomy": 111,
-        "specs-hidden": 92,
-        "missing-sku": 2,
         "thin-description": 28,
         "no-images": 2
       }
