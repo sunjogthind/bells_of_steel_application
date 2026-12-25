@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:17:51.095Z",
+  "generated_at": "2026-12-25T19:05:52.346Z",
   "productCount": 29,
   "partCount": 68,
   "parts": [
@@ -75,7 +75,7 @@
       "ref": null,
       "sku": "SP-FID-SEATPAD",
       "priceCents": 2999,
-      "available": true,
+      "available": false,
       "machine": "FID Bench",
       "parentTitle": "FID Bench Spare Parts",
       "url": "https://bellsofsteel.com/products/fid-bench-spare-parts"
@@ -130,7 +130,7 @@
       "ref": null,
       "sku": "SP-PSM-MA-SFTYRUNG",
       "priceCents": 999,
-      "available": true,
+      "available": false,
       "machine": "Pandemonium Squat Machine",
       "parentTitle": "Pandemonium Squat Machine Spare Parts",
       "url": "https://bellsofsteel.com/products/pandemonium-squat-machine-spare-parts"
@@ -174,7 +174,7 @@
       "ref": "17",
       "sku": "SP-CBLTWR-HNDL-BUSH",
       "priceCents": 599,
-      "available": true,
+      "available": false,
       "machine": "Cable Tower",
       "parentTitle": "Cable Tower Spare Parts (STK-PULT4-MA / PULT5-MA)",
       "url": "https://bellsofsteel.com/products/cable-tower-spare-parts"
@@ -383,7 +383,7 @@
       "ref": null,
       "sku": "SP-72LA-RA-HDR-CBL",
       "priceCents": 2099,
-      "available": true,
+      "available": false,
       "machine": "Lat Pulldown / Row Rack Attachment",
       "parentTitle": "Lat Pulldown / Row Rack Attachment Spare Parts",
       "url": "https://bellsofsteel.com/products/lat-pulldown-row-rack-attachment-spare-parts"
@@ -493,7 +493,7 @@
       "ref": null,
       "sku": "SP-ADJKB-BOLT",
       "priceCents": 599,
-      "available": true,
+      "available": false,
       "machine": "Adjustable Kettlebell & Macebell",
       "parentTitle": "Adjustable Kettlebell & Macebell Spare Parts",
       "url": "https://bellsofsteel.com/products/adjustable-kettlebell-macebell-spare-parts"
@@ -515,7 +515,7 @@
       "ref": null,
       "sku": "SP-UTIL-ADJ-BEN-BACKPAD",
       "priceCents": 3199,
-      "available": true,
+      "available": false,
       "machine": "Utility Adjustable Bench",
       "parentTitle": "Utility Adjustable Bench Spare Parts",
       "url": "https://bellsofsteel.com/products/utility-adjustable-bench-spare-parts"
@@ -526,7 +526,7 @@
       "ref": null,
       "sku": "SP-UTIL-ADJ-BEN-SEATPAD",
       "priceCents": 1699,
-      "available": true,
+      "available": false,
       "machine": "Utility Adjustable Bench",
       "parentTitle": "Utility Adjustable Bench Spare Parts",
       "url": "https://bellsofsteel.com/products/utility-adjustable-bench-spare-parts"
@@ -603,7 +603,7 @@
       "ref": null,
       "sku": "SP-EXPSPRNGS-7PK",
       "priceCents": 1699,
-      "available": true,
+      "available": false,
       "machine": "Chest Expander Replacement Springs",
       "parentTitle": "Chest Expander Replacement Springs",
       "url": "https://bellsofsteel.com/products/chest-expander-replacement-springs"

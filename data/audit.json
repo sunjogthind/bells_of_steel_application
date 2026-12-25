@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T19:17:51.178Z",
-  "snapshot": "2026-12-24T19:17:50.914Z",
+  "generated_at": "2026-12-25T19:05:52.409Z",
+  "snapshot": "2026-12-25T19:05:52.187Z",
   "scanned": 491,
   "variants": 1367,
   "findings": [
@@ -568,9 +568,9 @@
       "id": "oos-published",
       "severity": "medium",
       "title": "Products are published with every variant out of stock",
-      "count": 68,
+      "count": 71,
       "unit": "products",
-      "summary": "68 products have no purchasable variant but remain live in the storefront feed.",
+      "summary": "71 products have no purchasable variant but remain live in the storefront feed.",
       "impact": "These pages still absorb ad clicks, still rank, and still take up crawl budget, and every visit that reaches one converts at zero. They are also the pages most likely to generate a \"when is this back?\" ticket.",
       "fix": "Auto-route sustained zero-inventory products to a back-in-stock capture page rather than leaving a dead add-to-cart button.",
       "evidence": [
@@ -623,6 +623,14 @@
           ]
         },
         {
+          "label": "Utility Adjustable Bench Spare Parts",
+          "detail": "2 variants, none available",
+          "delta": "unbuyable",
+          "links": [
+            "https://bellsofsteel.com/products/utility-adjustable-bench-spare-parts"
+          ]
+        },
+        {
           "label": "ABsyidyan Stainless Steel Ab Roller",
           "detail": "1 variant, none available",
           "delta": "unbuyable",
@@ -644,14 +652,6 @@
           "delta": "unbuyable",
           "links": [
             "https://bellsofsteel.com/products/manticore-two-post-converter-bench"
-          ]
-        },
-        {
-          "label": "Divider for Bumper Plate Shelf (Pack of 3)",
-          "detail": "1 variant, none available",
-          "delta": "unbuyable",
-          "links": [
-            "https://bellsofsteel.com/products/divider-for-bumper-plate-shelf"
           ]
         }
       ]
