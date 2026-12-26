@@ -1,6 +1,457 @@
 {
-  "generated_at": "2026-12-25T19:05:52.491Z",
+  "generated_at": "2026-12-26T17:52:41.887Z",
   "runs": [
+    {
+      "at": "2026-12-26T17:52:41.613Z",
+      "date": "2026-12-26",
+      "baseline": false,
+      "comparedTo": "2026-12-25T19:05:52.187Z",
+      "productCount": 491,
+      "changeCount": 391,
+      "bySeverity": {
+        "alert": 4,
+        "notable": 137,
+        "good": 3,
+        "info": 247
+      },
+      "changes": [
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Drop-In Belt Squat / Stinger Belt Squat",
+          "handle": "drop-in-belt-squat-stinger-belt-squat",
+          "detail": "$1899.99 → $1709.99 ($190.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Reverse Inverse Hammer GHD Kit",
+          "handle": "reverse-inverse-hammer-ghd-kit",
+          "detail": "$799.99 → $719.99 ($80.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Reverse Inverse Hammer Back Extension Kit",
+          "handle": "reverse-inverse-hammer-back-extension-kit",
+          "detail": "$249.99 → $219.99 ($30.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Reverse Inverse Hammer Assist Arm Kit",
+          "handle": "reverse-inverse-hammer-assist-arm-kit",
+          "detail": "$599.99 → $539.99 ($60.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Reverse Inverse Hammer 3-in-1 GHD & Nordic Curl Machine",
+          "handle": "reverse-inverse-hammer",
+          "detail": "$1049.99 → $944.99 ($105.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "T-Bar Row Platform & Bench Spotter Platform",
+          "handle": "bench-spotter-deck-t-bar-row-platform",
+          "detail": "$479.99 → $431.99 ($48.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Anvil Handles",
+          "handle": "anvil-handles",
+          "detail": "$179.99 → $161.99 ($18.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Selfie Sentinel - Magnetic Rack Phone Holder",
+          "handle": "selfie-sentinel",
+          "detail": "$24.99 → $19.99 ($5.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Human Trainer - Ceiling Mounts",
+          "handle": "human-trainer-ceiling-mounts",
+          "detail": "$24.99 → $21.99 ($3.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Kettlebell Wrap",
+          "handle": "kettlebell-wrap",
+          "detail": "$34.99 → $30.99 ($4.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Rotational Pulley",
+          "handle": "human-trainer-rotational-pulley-kit",
+          "detail": "$99.99 → $89.99 ($10.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Agility Ladder and Leg Cord Bundle",
+          "handle": "human-trainer-agility-ladder-and-leg-cord-bundle",
+          "detail": "$99.99 → $89.99 ($10.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Oblivyon Tower - 3x3\" Cable Tower - Back Upright",
+          "handle": "oblivyon-tower-3x3-cable-tower-back-upright",
+          "detail": "$199.99 → $179.99 ($20.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Ripcords Premium Resistance Bands",
+          "handle": "ripcords-premium-resistance-bands",
+          "detail": "$15.99 → $13.99 ($2.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Human Trainer Bodyweight Suspension System",
+          "handle": "human-trainer-bodyweight-suspension-system",
+          "detail": "$99.99 → $89.99 ($10.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Leg Cords",
+          "handle": "leg-cords",
+          "detail": "$29.99 → $26.99 ($3.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Prebuilt Bumper Plate Storage",
+          "handle": "prebuilt-bumper-plate-storage",
+          "detail": "$349.99 → $304.99 ($45.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Cable Accessory Bundle",
+          "handle": "cable-accessory-bundle",
+          "detail": "$124.99 → $96.99 ($28.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "ABsyidyan Stainless Steel Ab Roller",
+          "handle": "absyidyan-stainless-steel-ab-roller",
+          "detail": "$99.99 → $89.99 ($10.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Roc Foldable 4 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-four-post-cage-prebuilt",
+          "detail": "$1284.90 → $1143.90 ($141.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Roc Foldable 2 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-two-post-cage-prebuilt",
+          "detail": "$719.95 → $633.95 ($86.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Collegiate Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-collegiate-power-rack-prebuilt",
+          "detail": "$1724.87 → $1534.84 ($190.03 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Folding Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manctiore-folding-power-rack-prebuilt",
+          "detail": "$1474.92 → $1313.92 ($161.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Folding Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-folding-half-rack-prebuilt",
+          "detail": "$934.95 → $828.95 ($106.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
+          "detail": "$1309.89 → $1171.86 ($138.03 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Four Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-four-post-power-rack-prebuilt",
+          "detail": "$1317.89 → $1178.83 ($139.06 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-squat-stand-prebuilt",
+          "detail": "$874.94 → $772.95 ($101.99 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Six Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-six-post-power-rack-prebuilt",
+          "detail": "$2459.82 → $2184.82 ($275.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-flat-foot-power-rack-prebuilt",
+          "detail": "$1644.89 → $1459.89 ($185.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-four-post-power-rack-prebuilt",
+          "detail": "$1509.90 → $1342.90 ($167.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt",
+          "detail": "$639.95 → $568.95 ($71.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt",
+          "detail": "$958.92 → $848.92 ($110.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt",
+          "detail": "$1799.86 → $1587.87 ($211.99 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt",
+          "detail": "$1441.88 → $1266.86 ($175.02 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Basilisk Stack Loaded Leg Extension / Leg Curl",
+          "handle": "basilisk-stack-loaded-leg-extension-leg-curl",
+          "detail": "$164.99 → $147.99 ($17.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Six Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-six-post-power-rack-prebuilt",
+          "detail": "$2192.82 → $1945.76 ($247.06 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Fat Bar - Lat Pulldown Bar",
+          "handle": "fat-bar-lat-pulldown-bar",
+          "detail": "$99.99 → $79.99 ($20.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Multi-Purpose Olympic Barbell – The Utility Bar",
+          "handle": "multi-purpose-barbell",
+          "detail": "$249.99 → $209.99 ($40.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Four Post Converter Bench",
+          "handle": "manticore-four-post-converter-bench",
+          "detail": "$1099.99 → $989.99 ($110.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Manticore Two Post Converter Bench",
+          "handle": "manticore-two-post-converter-bench",
+          "detail": "$1029.99 → $909.99 ($120.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Four Post Converter Bench",
+          "handle": "hydra-four-post-converter-bench",
+          "detail": "$999.99 → $899.99 ($100.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Hydra Two Post Converter Bench",
+          "handle": "hydra-two-post-converter-bench",
+          "detail": "$799.99 → $719.99 ($80.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Half Rack Conversion Kits",
+          "handle": "half-rack-conversion-kits",
+          "detail": "$374.99 → $314.99 ($60.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Crossmember For Converter Bench - 43\"",
+          "handle": "crossmember-for-converter-bench-43",
+          "detail": "$129.99 → $116.99 ($13.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Converter Bench - Flat Bench",
+          "handle": "converter-bench-flat-drop-in",
+          "detail": "$259.99 → $233.99 ($26.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Kolossyem Rack",
+          "handle": "kolossyem-rack",
+          "detail": "$5299.99 → $4769.99 ($530.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Cable Tower Squat Stands",
+          "handle": "cable-tower-squat-stands",
+          "detail": "$895.99 → $759.99 ($136.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Cable Tower",
+          "handle": "cable-tower",
+          "detail": "$419.99 → $369.99 ($50.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Deadlift Bar",
+          "handle": "deadlift-bar",
+          "detail": "$269.99 → $228.99 ($41.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Gym Storage Builder",
+          "handle": "gym-storage-builder",
+          "detail": "$302.99 → $271.99 ($31.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Specialty Bar Bundle",
+          "handle": "specialty-bar-bundle",
+          "detail": "$1149.99 → $1029.99 ($120.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "Open Trap Bar / Hex Bar",
+          "handle": "open-trap-hex-bar",
+          "detail": "$299.99 → $209.99 ($90.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "108\" Manticore Vertical Uprights",
+          "handle": "manticore-uprights-hidden-1",
+          "detail": "$379.98 → $339.99 ($39.99 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "notable",
+          "title": "108\" Hydra Vertical Uprights",
+          "handle": "hydra-vertical-upright-hidden-1",
+          "detail": "$319.99 → $229.96 ($90.03 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Storage Shelves",
+          "handle": "storage-shelves",
+          "detail": "$99.99 → $89.99 ($10.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Divider for Bumper Plate Shelf (Pack of 3)",
+          "handle": "divider-for-bumper-plate-shelf",
+          "detail": "$79.99 → $71.99 ($8.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Rack Junctions - 3\" x 3\"",
+          "handle": "rack-junctions-3-x-3",
+          "detail": "$29.99 → $26.99 ($3.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Flat-Iron Tricep Press Cable Attachment",
+          "handle": "flat-iron-tricep-press-cable-attachment",
+          "detail": "$39.99 → $31.99 ($8.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Footplate for Cable Tower/All In One Trainer",
+          "handle": "footplate-for-cable-tower",
+          "detail": "$89.99 → $75.99 ($14.00 cheaper)"
+        },
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "Legacy Leg Extension / Hamstring Curl Machine - Plate Loaded",
+          "handle": "leg-extension-and-curl-machine",
+          "detail": "$199.99 → $169.99 ($30.00 cheaper)"
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 8,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 11,
+        "fake-sale": 4,
+        "oos-published": 73,
+        "taxonomy": 115,
+        "specs-hidden": 96,
+        "missing-sku": 3,
+        "thin-description": 30,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-25T19:05:52.187Z",
       "date": "2026-12-25",
@@ -5428,226 +5879,6 @@
         "parts-coverage": 11,
         "fake-sale": 4,
         "oos-published": 84,
-        "taxonomy": 115,
-        "specs-hidden": 97,
-        "missing-sku": 4,
-        "thin-description": 28,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-25T22:01:32.261Z",
-      "date": "2026-11-25",
-      "baseline": false,
-      "comparedTo": "2026-11-24T22:48:35.948Z",
-      "productCount": 492,
-      "changeCount": 27,
-      "bySeverity": {
-        "alert": 4,
-        "notable": 0,
-        "good": 8,
-        "info": 15
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Fat Bar - Lat Pulldown Bar",
-          "handle": "fat-bar-lat-pulldown-bar",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Fat Bar - Lat Pulldown Bar",
-          "handle": "fat-bar-lat-pulldown-bar",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Calibrated Powerlifting Plates - KG Sets",
-          "handle": "calibrated-powerlifiting-plates-kg-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Calibrated Powerlifting Plates - KG Sets",
-          "handle": "calibrated-powerlifiting-plates-kg-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Calibrated Powerlifting Plates - LB Sets",
-          "handle": "calibrated-powerlifiting-plates-lb-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Calibrated Powerlifting Plates - LB Sets",
-          "handle": "calibrated-powerlifiting-plates-lb-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Black Mighty Grip Olympic Weight Plate Sets",
-          "handle": "black-mighty-grip-iron-plate-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Black Mighty Grip Olympic Weight Plate Sets",
-          "handle": "black-mighty-grip-iron-plate-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Blitz Mountain Climber Treadmill",
-          "handle": "blitz-mountain-climber-treadmill",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Blitz Mountain Climber Treadmill",
-          "handle": "blitz-mountain-climber-treadmill",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Fat Bar - Straight Handle Bar",
-          "handle": "fat-bar-straight-handle-bar",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Fat Bar - Straight Handle Bar",
-          "handle": "fat-bar-straight-handle-bar",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Leg Press Hack Squat Machine",
-          "handle": "leg-press-hack-squat-set",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Leg Press Hack Squat Machine",
-          "handle": "leg-press-hack-squat-set",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Foam Roller Storage",
-          "handle": "foam-roller-storage",
-          "detail": "$113.99 → $125.99 (+$12.00)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Multi Grip Curl Bar Cable Attachment",
-          "handle": "multi-grip-curl-bar",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Multi Grip Curl Bar Cable Attachment",
-          "handle": "multi-grip-curl-bar",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Deadlift Jack with Rollers",
-          "handle": "deadlift-jack",
-          "detail": "$88.99 → $97.99 (+$9.00)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Mighty Wrist Wraps",
-          "handle": "mighty-wrist-wraps",
-          "detail": "$10.99 → $10.97 ($0.02 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Mighty Grip Medicine Balls",
-          "handle": "mighty-grip-medicine-balls",
-          "detail": "$11.99 → $11.97 ($0.02 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Split Squat Leg Roller Rack Attachment",
-          "handle": "split-squat-leg-roller-attachment",
-          "detail": "$61.99 → $67.99 (+$6.00)"
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 13 → 11."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 83 → 81."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 8,
-        "zero-weight": 41,
-        "vendor-corrupt": 0,
-        "compat-graph": 5,
-        "parts-coverage": 11,
-        "fake-sale": 4,
-        "oos-published": 81,
         "taxonomy": 115,
         "specs-hidden": 97,
         "missing-sku": 4,
