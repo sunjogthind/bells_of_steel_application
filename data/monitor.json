@@ -1,6 +1,156 @@
 {
-  "generated_at": "2026-12-26T17:52:41.887Z",
+  "generated_at": "2026-12-27T18:16:47.798Z",
   "runs": [
+    {
+      "at": "2026-12-27T18:16:47.517Z",
+      "date": "2026-12-27",
+      "baseline": false,
+      "comparedTo": "2026-12-26T17:52:41.613Z",
+      "productCount": 491,
+      "changeCount": 17,
+      "bySeverity": {
+        "alert": 5,
+        "notable": 0,
+        "good": 4,
+        "info": 8
+      },
+      "changes": [
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Four Post Converter Bench",
+          "handle": "manticore-four-post-converter-bench",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Manticore Four Post Converter Bench",
+          "handle": "manticore-four-post-converter-bench",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Two Post Converter Bench",
+          "handle": "manticore-two-post-converter-bench",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Manticore Two Post Converter Bench",
+          "handle": "manticore-two-post-converter-bench",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "All-Black Bumper Plate Sets",
+          "handle": "all-black-bumper-plate-sets",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "All-Black Bumper Plate Sets",
+          "handle": "all-black-bumper-plate-sets",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Rubber Coated Iron Weight Plate Sets",
+          "handle": "rubber-coated-iron-weight-plate-sets",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Rubber Coated Iron Weight Plate Sets",
+          "handle": "rubber-coated-iron-weight-plate-sets",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Sisyphean Stepper - Manual Stair Climber",
+          "handle": "sisyphean-stepper",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Sisyphean Stepper - Manual Stair Climber",
+          "handle": "sisyphean-stepper",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Leg Press Hack Squat Machine",
+          "handle": "leg-press-hack-squat-set",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Leg Press Hack Squat Machine",
+          "handle": "leg-press-hack-squat-set",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Adjustable Utility Bench",
+          "handle": "adjustable-utility-bench",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Adjustable Utility Bench",
+          "handle": "adjustable-utility-bench",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Double Hook Straight Bar Cable Attachment",
+          "handle": "double-hook-straight-bar",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Double Hook Straight Bar Cable Attachment",
+          "handle": "double-hook-straight-bar",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "parts-coverage",
+          "handle": null,
+          "detail": "Audit rule \"parts-coverage\" moved 11 → 13."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 8,
+        "zero-weight": 42,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 13,
+        "fake-sale": 4,
+        "oos-published": 73,
+        "taxonomy": 115,
+        "specs-hidden": 96,
+        "missing-sku": 3,
+        "thin-description": 30,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-26T17:52:41.613Z",
       "date": "2026-12-26",
@@ -5799,86 +5949,6 @@
         "parts-coverage": 13,
         "fake-sale": 4,
         "oos-published": 87,
-        "taxonomy": 115,
-        "specs-hidden": 97,
-        "missing-sku": 4,
-        "thin-description": 28,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-26T21:59:42.964Z",
-      "date": "2026-11-26",
-      "baseline": false,
-      "comparedTo": "2026-11-25T22:01:32.261Z",
-      "productCount": 492,
-      "changeCount": 7,
-      "bySeverity": {
-        "alert": 4,
-        "notable": 0,
-        "good": 0,
-        "info": 3
-      },
-      "changes": [
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Rotational Pulley",
-          "handle": "human-trainer-rotational-pulley-kit",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Rotational Pulley",
-          "handle": "human-trainer-rotational-pulley-kit",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "alert",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 81 → 84."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 8,
-        "zero-weight": 41,
-        "vendor-corrupt": 0,
-        "compat-graph": 5,
-        "parts-coverage": 11,
-        "fake-sale": 4,
-        "oos-published": 84,
         "taxonomy": 115,
         "specs-hidden": 97,
         "missing-sku": 4,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:52:41.746Z",
+  "generated_at": "2026-12-27T18:16:47.653Z",
   "productCount": 29,
   "partCount": 68,
   "parts": [
@@ -820,10 +820,10 @@
       "url": "https://bellsofsteel.com/products/residential-manual-treadmill"
     },
     {
-      "title": "Sisyphean Stepper - Manual Stair Climber",
-      "type": "Cardio Machine",
-      "priceCents": 129997,
-      "url": "https://bellsofsteel.com/products/sisyphean-stepper"
+      "title": "Leg Press Hack Squat Machine",
+      "type": "Strength Machine",
+      "priceCents": 169999,
+      "url": "https://bellsofsteel.com/products/leg-press-hack-squat-set"
     },
     {
       "title": "The Dreadmill",
@@ -838,10 +838,22 @@
       "url": "https://bellsofsteel.com/products/belt-squat-machine"
     },
     {
+      "title": "Manticore Four Post Converter Bench",
+      "type": "Bench",
+      "priceCents": 98999,
+      "url": "https://bellsofsteel.com/products/manticore-four-post-converter-bench"
+    },
+    {
       "title": "Blitz Air Rower",
       "type": "Cardio Machine",
       "priceCents": 92999,
       "url": "https://bellsofsteel.com/products/blitz-air-rower"
+    },
+    {
+      "title": "Manticore Two Post Converter Bench",
+      "type": "Bench",
+      "priceCents": 90999,
+      "url": "https://bellsofsteel.com/products/manticore-two-post-converter-bench"
     },
     {
       "title": "Hydra Four Post Converter Bench",
