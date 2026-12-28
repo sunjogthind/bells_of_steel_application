@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:16:47.653Z",
+  "generated_at": "2026-12-28T23:04:11.665Z",
   "productCount": 29,
   "partCount": 68,
   "parts": [
@@ -850,12 +850,6 @@
       "url": "https://bellsofsteel.com/products/blitz-air-rower"
     },
     {
-      "title": "Manticore Two Post Converter Bench",
-      "type": "Bench",
-      "priceCents": 90999,
-      "url": "https://bellsofsteel.com/products/manticore-two-post-converter-bench"
-    },
-    {
       "title": "Hydra Four Post Converter Bench",
       "type": "Bench",
       "priceCents": 89999,
@@ -878,12 +872,6 @@
       "type": "Bench",
       "priceCents": 71999,
       "url": "https://bellsofsteel.com/products/hydra-two-post-converter-bench"
-    },
-    {
-      "title": "Blitz Stepper",
-      "type": "Cardio Machine",
-      "priceCents": 69997,
-      "url": "https://bellsofsteel.com/products/blitz-stepper"
     }
   ],
   "symptoms": [
