@@ -1,6 +1,317 @@
 {
-  "generated_at": "2026-12-29T20:31:16.438Z",
+  "generated_at": "2026-12-30T19:57:16.891Z",
   "runs": [
+    {
+      "at": "2026-12-30T19:57:16.491Z",
+      "date": "2026-12-30",
+      "baseline": false,
+      "comparedTo": "2026-12-29T20:31:15.987Z",
+      "productCount": 491,
+      "changeCount": 40,
+      "bySeverity": {
+        "alert": 18,
+        "notable": 0,
+        "good": 4,
+        "info": 18
+      },
+      "changes": [
+        {
+          "kind": "price",
+          "severity": "info",
+          "title": "LegLock 3-in-1 Leg Holder, Foot Plate & Step",
+          "handle": "leglock-60",
+          "detail": "$229.00 → $199.99 ($29.01 cheaper)"
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Roc Foldable 4 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-four-post-cage-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Roc Foldable 4 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-four-post-cage-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Roc Foldable 2 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-two-post-cage-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Roc Foldable 2 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-two-post-cage-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Hydra Flat Foot Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-3-x-3-inch-flat-foot-power-rack-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Four Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-four-post-power-rack-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Hydra Four Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-four-post-power-rack-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Six Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-six-post-power-rack-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Hydra Six Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-six-post-power-rack-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Kolossyem Rack",
+          "handle": "kolossyem-rack",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Kolossyem Rack",
+          "handle": "kolossyem-rack",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Deadlift Platform Bamboo Insert (Left)",
+          "handle": "deadlift-platform-bamboo-insert-left",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Deadlift Platform Bamboo Insert (Left)",
+          "handle": "deadlift-platform-bamboo-insert-left",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Gymnastics Rings",
+          "handle": "gymnastics-rings",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra BOS Logo Tag - FREE FOR BUILDERS",
+          "handle": "hydra-logo-tag-free",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Hydra BOS Logo Tag - FREE FOR BUILDERS",
+          "handle": "hydra-logo-tag-free",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Roc Foldable 4 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-four-post-cage-prebuilt-hgb",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Roc Foldable 4 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-four-post-cage-prebuilt-hgb",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Roc Foldable 2 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-two-post-cage-prebuilt-hgb",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Roc Foldable 2 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "roc-foldable-two-post-cage-prebuilt-hgb",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Trifold Mat",
+          "handle": "trifold-mat",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Trifold Mat",
+          "handle": "trifold-mat",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Blitz Stepper",
+          "handle": "blitz-stepper",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Blitz Stepper",
+          "handle": "blitz-stepper",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "6-In-1 Soft Foam Plyo Box / Squat Box",
+          "handle": "6-in-1-foam-plyo-squat-box",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "6-In-1 Soft Foam Plyo Box / Squat Box",
+          "handle": "6-in-1-foam-plyo-squat-box",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "All-in-One Trainer",
+          "handle": "all-in-one-trainer",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "zero-price",
+          "handle": null,
+          "detail": "Audit rule \"zero-price\" moved 8 → 7."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "zero-weight",
+          "handle": null,
+          "detail": "Audit rule \"zero-weight\" moved 42 → 41."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "parts-coverage",
+          "handle": null,
+          "detail": "Audit rule \"parts-coverage\" moved 11 → 12."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 79 → 94."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 7,
+        "zero-weight": 41,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 12,
+        "fake-sale": 4,
+        "oos-published": 94,
+        "taxonomy": 115,
+        "specs-hidden": 96,
+        "missing-sku": 3,
+        "thin-description": 30,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-29T20:31:15.987Z",
       "date": "2026-12-29",
@@ -5001,457 +5312,6 @@
         "parts-coverage": 10,
         "fake-sale": 4,
         "oos-published": 103,
-        "taxonomy": 115,
-        "specs-hidden": 97,
-        "missing-sku": 4,
-        "thin-description": 28,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-11-29T21:00:05.329Z",
-      "date": "2026-11-29",
-      "baseline": false,
-      "comparedTo": "2026-11-28T20:38:19.264Z",
-      "productCount": 492,
-      "changeCount": 103,
-      "bySeverity": {
-        "alert": 19,
-        "notable": 4,
-        "good": 5,
-        "info": 75
-      },
-      "changes": [
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Anvil Handles",
-          "handle": "anvil-handles",
-          "detail": "$161.99 → $143.99 ($18.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Selfie Sentinel - Magnetic Rack Phone Holder",
-          "handle": "selfie-sentinel",
-          "detail": "$24.99 → $21.99 ($3.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Oblivyon Tower - 3x3\" Cable Tower - Back Upright",
-          "handle": "oblivyon-tower-3x3-cable-tower-back-upright",
-          "detail": "$179.99 → $159.99 ($20.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Hydra Four Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-four-post-power-rack-prebuilt",
-          "detail": "$1113.89 → $1110.89 ($3.00 cheaper)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-squat-stand-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-squat-stand-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-four-post-power-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-four-post-power-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Hydra Six Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-six-post-power-rack-prebuilt",
-          "detail": "$1852.32 → $1849.32 ($3.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Fat Bar - Lat Pulldown Bar",
-          "handle": "fat-bar-lat-pulldown-bar",
-          "detail": "$84.99 → $74.99 ($10.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Crossmember For Converter Bench - 43\"",
-          "handle": "crossmember-for-converter-bench-43",
-          "detail": "$116.99 → $103.99 ($13.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Converter Bench - Flat Bench",
-          "handle": "converter-bench-flat-drop-in",
-          "detail": "$233.99 → $194.99 ($39.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "3x3 Cable Tower to Rack Connection Kit",
-          "handle": "3x3-cable-tower-to-rack-connection-kit",
-          "detail": "$116.99 → $96.99 ($20.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "notable",
-          "title": "Oblivyon Tower - 3\" x 3” Cable Tower",
-          "handle": "oblivyon-tower-3x3-cable-tower",
-          "detail": "$849.99 → $783.99 ($66.00 cheaper)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
-          "handle": "kraken-manticore-6-post-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Smith Machine Rack - 6-Post with Kraken - Manticore (3\" x 3\", 1\" Holes)",
-          "handle": "kraken-manticore-6-post-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Safety Straps for Hydra & Manticore Racks",
-          "handle": "safety-straps",
-          "detail": "$29.99 → $28.99 ($1.00 cheaper)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Urethane-Coated Change Plate Sets",
-          "handle": "urethane-coated-change-plate-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Urethane-Coated Change Plate Sets",
-          "handle": "urethane-coated-change-plate-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Dead Bounce Conflict Bumper Plate Sets",
-          "handle": "conflict-bouncers-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Dead Bounce Conflict Bumper Plate Sets",
-          "handle": "conflict-bouncers-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Calibrated Powerlifting Plates - KG Sets",
-          "handle": "calibrated-powerlifiting-plates-kg-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Calibrated Powerlifting Plates - KG Sets",
-          "handle": "calibrated-powerlifiting-plates-kg-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Gray Mighty Grip Olympic Weight Plate Sets",
-          "handle": "mighty-grip-plate-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Gray Mighty Grip Olympic Weight Plate Sets",
-          "handle": "mighty-grip-plate-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Calibrated Powerlifting Plates - LB Sets",
-          "handle": "calibrated-powerlifiting-plates-lb-sets",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Calibrated Powerlifting Plates - LB Sets",
-          "handle": "calibrated-powerlifiting-plates-lb-sets",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Adjustable Macebell",
-          "handle": "adjustable-macebell",
-          "detail": "$164.99 → $146.99 ($18.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Swivel Shackles",
-          "handle": "swivel-shackles",
-          "detail": "$24.99 → $19.99 ($5.00 cheaper)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Residential Bumper Plate Tree",
-          "handle": "residential-bumper-plate-tree",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Residential Bumper Plate Tree",
-          "handle": "residential-bumper-plate-tree",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Rubber Coated Iron Weight Plate Sets",
-          "handle": "rubber-coated-iron-weight-plate-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Rubber Coated Iron Weight Plate Sets",
-          "handle": "rubber-coated-iron-weight-plate-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Tibialis Trainer Machine",
-          "handle": "tibialis-trainer-machine",
-          "detail": "$199.99 → $179.99 ($20.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Utility Arm",
-          "handle": "utility-arm",
-          "detail": "$129.99 → $114.99 ($15.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Weighted Vest and Plates",
-          "handle": "weighted-vest-and-plates",
-          "detail": "$49.49 → $47.99 ($1.50 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Battle Rope",
-          "handle": "battle-rope",
-          "detail": "$94.99 → $90.99 ($4.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "3 Layer Band Peg - Deadlift Platform",
-          "handle": "3-layer-band-peg-deadlift-platform",
-          "detail": "$59.49 → $51.99 ($7.50 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Kraken Weight Stack Shroud (Single Side)",
-          "handle": "kraken-stack-shroud",
-          "detail": "$149.99 → $116.99 ($33.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "3 Layer Deadlift Platform Hardware (Corners,Ground Tabs & Fasteners)",
-          "handle": "3-layer-deadlift-platform-hardware-corners-ground-tabs-fasteners",
-          "detail": "$67.99 → $59.99 ($8.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Deadlift Platform Drop Pad Pair",
-          "handle": "deadlift-platform-drop-pad-pair",
-          "detail": "$157.24 → $128.99 ($28.25 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Bamboo Hoodie",
-          "handle": "bamboo-hoodie",
-          "detail": "$36.99 → $31.99 ($5.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Utility Seat for Hydra/Manticore",
-          "handle": "utility-seat-for-hydra-manticore",
-          "detail": "$69.99 → $57.99 ($12.00 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Barbell Cleaning Microfiber Towel",
-          "handle": "barbell-cleaning-microfiber-towel",
-          "detail": "$6.64 → $4.99 ($1.65 cheaper)"
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Chest Expander",
-          "handle": "chest-expander",
-          "detail": "$79.99 → $65.99 ($14.00 cheaper)"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore BOS Logo Tag (FREE FOR BUILDERS)",
-          "handle": "manticore-logo-tag-free",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore BOS Logo Tag (FREE FOR BUILDERS)",
-          "handle": "manticore-logo-tag-free",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-squat-stand-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Squat Stand - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-squat-stand-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-half-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-four-post-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Four Post Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-four-post-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "price",
-          "severity": "info",
-          "title": "Safety Strap Connectors",
-          "handle": "safety-strap-connectors",
-          "detail": "$69.99 → $67.99 ($2.00 cheaper)"
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 7,
-        "zero-weight": 41,
-        "vendor-corrupt": 0,
-        "compat-graph": 5,
-        "parts-coverage": 11,
-        "fake-sale": 4,
-        "oos-published": 106,
         "taxonomy": 115,
         "specs-hidden": 97,
         "missing-sku": 4,

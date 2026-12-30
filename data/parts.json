@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:31:16.163Z",
+  "generated_at": "2026-12-30T19:57:16.683Z",
   "productCount": 29,
   "partCount": 68,
   "parts": [
@@ -872,6 +872,12 @@
       "type": "Bench",
       "priceCents": 71999,
       "url": "https://bellsofsteel.com/products/hydra-two-post-converter-bench"
+    },
+    {
+      "title": "Blitz Stepper",
+      "type": "Cardio Machine",
+      "priceCents": 69997,
+      "url": "https://bellsofsteel.com/products/blitz-stepper"
     }
   ],
   "symptoms": [
