@@ -1,6 +1,317 @@
 {
-  "generated_at": "2026-12-30T19:57:16.891Z",
+  "generated_at": "2026-12-31T20:17:05.159Z",
   "runs": [
+    {
+      "at": "2026-12-31T20:17:04.908Z",
+      "date": "2026-12-31",
+      "baseline": false,
+      "comparedTo": "2026-12-30T19:57:16.491Z",
+      "productCount": 492,
+      "changeCount": 40,
+      "bySeverity": {
+        "alert": 6,
+        "notable": 0,
+        "good": 21,
+        "info": 13
+      },
+      "changes": [
+        {
+          "kind": "added",
+          "severity": "info",
+          "title": "Albatross Cable Fly Attachment for 60mm Cable Towers",
+          "detail": "New product in the feed at $549.99.",
+          "handle": "albatross-cable-fly-attachment"
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Lever Arms Rack Attachment",
+          "handle": "lever-arms-handle",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Ripcords Premium Resistance Bands",
+          "handle": "ripcords-premium-resistance-bands",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Human Trainer Bodyweight Suspension System",
+          "handle": "human-trainer-bodyweight-suspension-system",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Leg Cords",
+          "handle": "leg-cords",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Basilisk Stack Loaded Leg Extension / Leg Curl",
+          "handle": "basilisk-stack-loaded-leg-extension-leg-curl",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Manticore Four Post Converter Bench",
+          "handle": "manticore-four-post-converter-bench",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Manticore Two Post Converter Bench",
+          "handle": "manticore-two-post-converter-bench",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Two Post Converter Bench",
+          "handle": "hydra-two-post-converter-bench",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Cable Tower",
+          "handle": "cable-tower",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Specialty Bar Bundle",
+          "handle": "specialty-bar-bundle",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Pandemonium Squat – 3-in-1 Pendulum Squat / Calf Press / Viking Press Machine",
+          "handle": "pandemonium-squat",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Half Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-half-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "NÜOBELL-S Floor Stand",
+          "handle": "nuobell-s-floor-stand",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "NÜOBELL-S Floor Stand",
+          "handle": "nuobell-s-floor-stand",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Smith Machine Rack With Lat Pulldown - Hydra (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-4-post-smith-machine-prebuilt",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Smith Machine Rack With Lat Pulldown - Hydra (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-4-post-smith-machine-prebuilt",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Machined Iron Olympic Weight Plate Sets",
+          "handle": "machined-plate-sets",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Machined Iron Olympic Weight Plate Sets",
+          "handle": "machined-plate-sets",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "All-Black Bumper Plate Sets",
+          "handle": "all-black-bumper-plate-sets",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "All-Black Bumper Plate Sets",
+          "handle": "all-black-bumper-plate-sets",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt-hgb",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Manticore Half Rack - Prebuilt (3\" x 3\", 1\" Holes)",
+          "handle": "manticore-half-rack-prebuilt-hgb",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Squat Stand - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-squat-stand-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Six Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-six-post-power-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Six Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-six-post-power-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Four Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-four-post-power-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Four Post Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-four-post-power-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt-hgb",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Hydra Collegiate Power Rack - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "handle": "hydra-collegiate-power-rack-prebuilt-hgb",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "6-In-1 Soft Foam Plyo Box / Squat Box",
+          "handle": "6-in-1-foam-plyo-squat-box",
+          "detail": "Back in stock."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "6-In-1 Soft Foam Plyo Box / Squat Box",
+          "handle": "6-in-1-foam-plyo-squat-box",
+          "detail": "Resolved: all_variants_oos."
+        },
+        {
+          "kind": "stock",
+          "severity": "info",
+          "title": "Sit Up Mat",
+          "handle": "ab-mat",
+          "detail": "Went out of stock."
+        },
+        {
+          "kind": "regression",
+          "severity": "alert",
+          "title": "Sit Up Mat",
+          "handle": "ab-mat",
+          "detail": "New data issue: all_variants_oos."
+        },
+        {
+          "kind": "fixed",
+          "severity": "good",
+          "title": "Mark Wildman Adjustable Kettlebell",
+          "handle": "mark-wildman-adjustable-kettlebells",
+          "detail": "Resolved: zero_shipping_weight."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "zero-weight",
+          "handle": null,
+          "detail": "Audit rule \"zero-weight\" moved 41 → 30."
+        },
+        {
+          "kind": "rule",
+          "severity": "good",
+          "title": "oos-published",
+          "handle": null,
+          "detail": "Audit rule \"oos-published\" moved 94 → 93."
+        },
+        {
+          "kind": "rule",
+          "severity": "alert",
+          "title": "taxonomy",
+          "handle": null,
+          "detail": "Audit rule \"taxonomy\" moved 115 → 116."
+        }
+      ],
+      "rules": {
+        "duplicate-pricing": 16,
+        "zero-price": 7,
+        "zero-weight": 30,
+        "vendor-corrupt": 0,
+        "compat-graph": 6,
+        "parts-coverage": 12,
+        "fake-sale": 4,
+        "oos-published": 93,
+        "taxonomy": 116,
+        "specs-hidden": 96,
+        "missing-sku": 3,
+        "thin-description": 30,
+        "no-images": 2
+      }
+    },
     {
       "at": "2026-12-30T19:57:16.491Z",
       "date": "2026-12-30",
@@ -5120,198 +5431,6 @@
         "parts-coverage": 10,
         "fake-sale": 4,
         "oos-published": 83,
-        "taxonomy": 115,
-        "specs-hidden": 97,
-        "missing-sku": 4,
-        "thin-description": 28,
-        "no-images": 2
-      }
-    },
-    {
-      "at": "2026-12-01T03:17:52.299Z",
-      "date": "2026-12-01",
-      "baseline": false,
-      "comparedTo": "2026-11-29T21:00:05.329Z",
-      "productCount": 491,
-      "changeCount": 23,
-      "bySeverity": {
-        "alert": 4,
-        "notable": 0,
-        "good": 8,
-        "info": 11
-      },
-      "changes": [
-        {
-          "kind": "removed",
-          "severity": "info",
-          "title": "Open Trap Bar / Hex Bar",
-          "detail": "No longer present in the storefront feed.",
-          "handle": "open-trap-hex-bar"
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Cable Accessory Bundle",
-          "handle": "cable-accessory-bundle",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Cable Accessory Bundle",
-          "handle": "cable-accessory-bundle",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Manticore Four Post Converter Bench",
-          "handle": "manticore-four-post-converter-bench",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Smith Machine Rack With Lat Pulldown - Hydra (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-4-post-smith-machine-prebuilt",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Smith Machine Rack With Lat Pulldown - Hydra (3\" x 3\", ⅝\" Holes)",
-          "handle": "hydra-4-post-smith-machine-prebuilt",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Dead Bounce Conflict Bumper Plate Sets",
-          "handle": "conflict-bouncers-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Dead Bounce Conflict Bumper Plate Sets",
-          "handle": "conflict-bouncers-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Calibrated Powerlifting Plates - KG Sets",
-          "handle": "calibrated-powerlifiting-plates-kg-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Calibrated Powerlifting Plates - KG Sets",
-          "handle": "calibrated-powerlifiting-plates-kg-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Gray Mighty Grip Olympic Weight Plate Sets",
-          "handle": "mighty-grip-plate-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Gray Mighty Grip Olympic Weight Plate Sets",
-          "handle": "mighty-grip-plate-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Calibrated Powerlifting Plates - LB Sets",
-          "handle": "calibrated-powerlifiting-plates-lb-sets",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Calibrated Powerlifting Plates - LB Sets",
-          "handle": "calibrated-powerlifiting-plates-lb-sets",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Weightlifting Platform",
-          "handle": "weightlifting-platform",
-          "detail": "Went out of stock."
-        },
-        {
-          "kind": "regression",
-          "severity": "alert",
-          "title": "Weightlifting Platform",
-          "handle": "weightlifting-platform",
-          "detail": "New data issue: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Manticore Flat Foot Power Rack - Prebuilt (3\" x 3\", 1\" Holes)",
-          "handle": "manticore-flat-foot-power-rack-prebuilt-hgb",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "stock",
-          "severity": "info",
-          "title": "Urethane Bumper Plates",
-          "handle": "urethane-bumper-plates",
-          "detail": "Back in stock."
-        },
-        {
-          "kind": "fixed",
-          "severity": "good",
-          "title": "Urethane Bumper Plates",
-          "handle": "urethane-bumper-plates",
-          "detail": "Resolved: all_variants_oos."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "parts-coverage",
-          "handle": null,
-          "detail": "Audit rule \"parts-coverage\" moved 11 → 10."
-        },
-        {
-          "kind": "rule",
-          "severity": "good",
-          "title": "oos-published",
-          "handle": null,
-          "detail": "Audit rule \"oos-published\" moved 106 → 103."
-        }
-      ],
-      "rules": {
-        "duplicate-pricing": 16,
-        "zero-price": 7,
-        "zero-weight": 41,
-        "vendor-corrupt": 0,
-        "compat-graph": 5,
-        "parts-coverage": 10,
-        "fake-sale": 4,
-        "oos-published": 103,
         "taxonomy": 115,
         "specs-hidden": 97,
         "missing-sku": 4,

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T19:57:16.770Z",
-  "snapshot": "2026-12-30T19:57:16.491Z",
-  "scanned": 491,
-  "variants": 1367,
+  "generated_at": "2026-12-31T20:17:05.079Z",
+  "snapshot": "2026-12-31T20:17:04.908Z",
+  "scanned": 492,
+  "variants": 1368,
   "findings": [
     {
       "id": "duplicate-pricing",
@@ -221,9 +221,9 @@
       "id": "zero-weight",
       "severity": "high",
       "title": "Physical products ship with no weight recorded",
-      "count": 41,
+      "count": 30,
       "unit": "products",
-      "summary": "52 variants over $50 are flagged as requiring shipping but carry a weight of 0 g.",
+      "summary": "37 variants over $50 are flagged as requiring shipping but carry a weight of 0 g.",
       "impact": "You move squat racks and plate sets on LTL freight, and weight is the input to the rate. A zero there means the carrier calculation is running on a default, and the gap between the quoted rate and the real one is absorbed on every one of these orders.",
       "fix": "Backfill weights from your packing data, then add a Shopify validation that refuses to publish a shipped product with a zero weight.",
       "evidence": [
@@ -257,14 +257,6 @@
           "delta": "0 g",
           "links": [
             "https://bellsofsteel.com/products/all-in-one-trainer-old"
-          ]
-        },
-        {
-          "label": "Pandemonium Squat – 3-in-1 Pendulum Squat / Calf Press / Viking Press Machine",
-          "detail": "$1439.99, Default Title",
-          "delta": "0 g",
-          "links": [
-            "https://bellsofsteel.com/products/pandemonium-squat"
           ]
         },
         {
@@ -305,6 +297,14 @@
           "delta": "0 g",
           "links": [
             "https://bellsofsteel.com/products/manticore-collegiate-power-rack-builder"
+          ]
+        },
+        {
+          "label": "Hydra Six Post Power Rack Builder (3\" x 3\", ⅝\" Holes)",
+          "detail": "$1134.99, Default Title",
+          "delta": "0 g",
+          "links": [
+            "https://bellsofsteel.com/products/hydra-six-post-power-rack-builder"
           ]
         }
       ]
@@ -520,12 +520,20 @@
       "id": "oos-published",
       "severity": "medium",
       "title": "Products are published with every variant out of stock",
-      "count": 94,
+      "count": 93,
       "unit": "products",
-      "summary": "94 products have no purchasable variant but remain live in the storefront feed.",
+      "summary": "93 products have no purchasable variant but remain live in the storefront feed.",
       "impact": "These pages still absorb ad clicks, still rank, and still take up crawl budget, and every visit that reaches one converts at zero. They are also the pages most likely to generate a \"when is this back?\" ticket.",
       "fix": "Auto-route sustained zero-inventory products to a back-in-stock capture page rather than leaving a dead add-to-cart button.",
       "evidence": [
+        {
+          "label": "Albatross Cable Fly Attachment for 60mm Cable Towers",
+          "detail": "1 variant, none available",
+          "delta": "unbuyable",
+          "links": [
+            "https://bellsofsteel.com/products/albatross-cable-fly-attachment"
+          ]
+        },
         {
           "label": "All-in-One Trainer - OLD Version on Clearance",
           "detail": "1 variant, none available",
@@ -597,14 +605,6 @@
           "links": [
             "https://bellsofsteel.com/products/roc-foldable-four-post-cage-prebuilt"
           ]
-        },
-        {
-          "label": "Roc Foldable 2 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
-          "detail": "1 variant, none available",
-          "delta": "unbuyable",
-          "links": [
-            "https://bellsofsteel.com/products/roc-foldable-two-post-cage-prebuilt"
-          ]
         }
       ]
     },
@@ -612,12 +612,20 @@
       "id": "taxonomy",
       "severity": "medium",
       "title": "A fifth of the catalogue has no product type",
-      "count": 115,
+      "count": 116,
       "unit": "products",
-      "summary": "95 products have an empty product_type and a further 20 use the literal string \"Hidden\" as their type.",
+      "summary": "96 products have an empty product_type and a further 20 use the literal string \"Hidden\" as their type.",
       "impact": "product_type is what your automated collections, storefront filters and any BigQuery or Looker grouping key off. Every product without one is invisible to that machinery, and \"Hidden\" is a visibility flag wearing a taxonomy field’s clothes.",
       "fix": "Most are inferable from the title alone; the classifier in this demo types 60 of them with a dozen rules. Backfill, then make type required at publish.",
       "evidence": [
+        {
+          "label": "Albatross Cable Fly Attachment for 60mm Cable Towers",
+          "detail": "product_type is empty",
+          "delta": "untyped",
+          "links": [
+            "https://bellsofsteel.com/products/albatross-cable-fly-attachment"
+          ]
+        },
         {
           "label": "Latitude Lat Pulldown Attachment",
           "detail": "product_type is empty",
@@ -672,14 +680,6 @@
           "delta": "untyped",
           "links": [
             "https://bellsofsteel.com/products/reverse-inverse-hammer-back-extension-kit"
-          ]
-        },
-        {
-          "label": "Reverse Inverse Hammer Assist Arm Kit",
-          "detail": "product_type is empty",
-          "delta": "untyped",
-          "links": [
-            "https://bellsofsteel.com/products/reverse-inverse-hammer-assist-arm-kit"
           ]
         }
       ]
@@ -848,7 +848,7 @@
   "clean": [
     {
       "label": "No SKU collisions",
-      "detail": "1338 SKUs checked, 1 reused across different products."
+      "detail": "1339 SKUs checked, 1 reused across different products."
     },
     {
       "label": "Discontinued products are genuinely unbuyable",
@@ -856,7 +856,7 @@
     },
     {
       "label": "Vendor is consistent everywhere else",
-      "detail": "482 products correctly attributed."
+      "detail": "483 products correctly attributed."
     }
   ]
 }
