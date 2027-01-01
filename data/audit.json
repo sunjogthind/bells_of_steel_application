@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:17:05.079Z",
-  "snapshot": "2026-12-31T20:17:04.908Z",
+  "generated_at": "2027-01-01T20:35:43.823Z",
+  "snapshot": "2027-01-01T20:35:43.545Z",
   "scanned": 492,
   "variants": 1368,
   "findings": [
@@ -129,9 +129,9 @@
       "id": "zero-price",
       "severity": "high",
       "title": "Products priced at $0.00 or $0.01 are exposed in the public feed",
-      "count": 7,
+      "count": 8,
       "unit": "products",
-      "summary": "31 purchasable variants across 7 products carry a price of $1.00 or less. 2 of them are recognisably deliberate, \"FREE FOR BUILDERS\" hardware and placeholder variants named \"Variant for price 0\" that belong to a bundling app.",
+      "summary": "32 purchasable variants across 8 products carry a price of $1.00 or less. 3 of them are recognisably deliberate, \"FREE FOR BUILDERS\" hardware and placeholder variants named \"Variant for price 0\" that belong to a bundling app.",
       "impact": "Nothing in the feed distinguishes these from real products, so anything reading products.json inherits them: shopping feeds, analytics, price monitoring, any internal tool. Spotter recommended one as the cheapest fix for an equipment gap until I filtered them out.",
       "fix": "Move builder scaffolding to a dedicated product type or unpublish it from the online-store channel so it stops appearing in the feed at all.",
       "evidence": [
@@ -520,20 +520,12 @@
       "id": "oos-published",
       "severity": "medium",
       "title": "Products are published with every variant out of stock",
-      "count": 93,
+      "count": 80,
       "unit": "products",
-      "summary": "93 products have no purchasable variant but remain live in the storefront feed.",
+      "summary": "80 products have no purchasable variant but remain live in the storefront feed.",
       "impact": "These pages still absorb ad clicks, still rank, and still take up crawl budget, and every visit that reaches one converts at zero. They are also the pages most likely to generate a \"when is this back?\" ticket.",
       "fix": "Auto-route sustained zero-inventory products to a back-in-stock capture page rather than leaving a dead add-to-cart button.",
       "evidence": [
-        {
-          "label": "Albatross Cable Fly Attachment for 60mm Cable Towers",
-          "detail": "1 variant, none available",
-          "delta": "unbuyable",
-          "links": [
-            "https://bellsofsteel.com/products/albatross-cable-fly-attachment"
-          ]
-        },
         {
           "label": "All-in-One Trainer - OLD Version on Clearance",
           "detail": "1 variant, none available",
@@ -543,19 +535,11 @@
           ]
         },
         {
-          "label": "Latitude Lat Pulldown Attachment",
-          "detail": "1 variant, none available",
+          "label": "Hydra Trident Station",
+          "detail": "2 variants, none available",
           "delta": "unbuyable",
           "links": [
-            "https://bellsofsteel.com/products/latitude-lat-pulldown-attachment"
-          ]
-        },
-        {
-          "label": "LegLock 3-in-1 Leg Holder, Foot Plate & Step",
-          "detail": "1 variant, none available",
-          "delta": "unbuyable",
-          "links": [
-            "https://bellsofsteel.com/products/leglock-60"
+            "https://bellsofsteel.com/products/hydra-trident-station"
           ]
         },
         {
@@ -599,11 +583,27 @@
           ]
         },
         {
-          "label": "Roc Foldable 4 Post Cage - Prebuilt (3\" x 3\", ⅝\" Holes)",
+          "label": "Fat Bar - Lat Pulldown Bar",
           "detail": "1 variant, none available",
           "delta": "unbuyable",
           "links": [
-            "https://bellsofsteel.com/products/roc-foldable-four-post-cage-prebuilt"
+            "https://bellsofsteel.com/products/fat-bar-lat-pulldown-bar"
+          ]
+        },
+        {
+          "label": "Manticore Two Post Converter Bench",
+          "detail": "1 variant, none available",
+          "delta": "unbuyable",
+          "links": [
+            "https://bellsofsteel.com/products/manticore-two-post-converter-bench"
+          ]
+        },
+        {
+          "label": "Kolossyem Rack",
+          "detail": "1 variant, none available",
+          "delta": "unbuyable",
+          "links": [
+            "https://bellsofsteel.com/products/kolossyem-rack"
           ]
         }
       ]

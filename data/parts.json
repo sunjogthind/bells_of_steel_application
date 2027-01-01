@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:17:05.026Z",
+  "generated_at": "2027-01-01T20:35:43.739Z",
   "productCount": 29,
   "partCount": 68,
   "parts": [
@@ -75,7 +75,7 @@
       "ref": null,
       "sku": "SP-FID-SEATPAD",
       "priceCents": 2999,
-      "available": false,
+      "available": true,
       "machine": "FID Bench",
       "parentTitle": "FID Bench Spare Parts",
       "url": "https://bellsofsteel.com/products/fid-bench-spare-parts"
@@ -383,7 +383,7 @@
       "ref": null,
       "sku": "SP-72LA-RA-HDR-CBL",
       "priceCents": 2099,
-      "available": false,
+      "available": true,
       "machine": "Lat Pulldown / Row Rack Attachment",
       "parentTitle": "Lat Pulldown / Row Rack Attachment Spare Parts",
       "url": "https://bellsofsteel.com/products/lat-pulldown-row-rack-attachment-spare-parts"
@@ -493,7 +493,7 @@
       "ref": null,
       "sku": "SP-ADJKB-BOLT",
       "priceCents": 599,
-      "available": false,
+      "available": true,
       "machine": "Adjustable Kettlebell & Macebell",
       "parentTitle": "Adjustable Kettlebell & Macebell Spare Parts",
       "url": "https://bellsofsteel.com/products/adjustable-kettlebell-macebell-spare-parts"
